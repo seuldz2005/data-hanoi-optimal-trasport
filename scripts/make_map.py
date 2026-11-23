@@ -27,6 +27,7 @@ from html import escape
 from pathlib import Path
 
 import folium
+from folium.utilities import JsCode
 import geopandas as gpd
 import numpy as np
 import pandas as pd
@@ -34,12 +35,31 @@ import pandas as pd
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
 
 from hanoi_ot.capacity import load_site_capacities  # noqa: E402
+from hanoi_ot.ccdv_cui2021 import build_grid_units  # noqa: E402
 from hanoi_ot.config import REPO_ROOT, get_logger, output_path  # noqa: E402
 from hanoi_ot.map_style import capacity_radius, facility_color, FACILITY_TYPE_COLORS  # noqa: E402
 
 log = get_logger("demo_map")
 
 PROCESSED = REPO_ROOT / "data" / "processed"
+
+
+def case2_grid_overlay(boundaries: gpd.GeoDataFrame, density_path: Path) -> folium.GeoJson:
+    density = pd.read_csv(density_path).set_index("commune_id")["children_5_14"]
+    communes = boundaries.to_crs(32648).join(density, on="commune_id", validate="one_to_one")
+    if communes["children_5_14"].isna().any():
+        raise ValueError("Case 2 population estimates are missing for some communes")
+    cells = build_grid_units(communes, cell_size_m=500.0)
+    grid = gpd.GeoDataFrame(
+        {"cell": [c.unit_id for c in cells], "children": [round(c.population, 1) for c in cells]},
+        geometry=[c.geometry for c in cells], crs=communes.crs,
+    ).to_crs(4326)
+    return folium.GeoJson(
+        grid.to_json(drop_id=True), name="MAP-2: Ô lưới CCDV · 500 m", show=False,
+        renderer=JsCode("L.canvas()"),
+        style_function=lambda _: {"color": "#0369a1", "weight": 1, "fillOpacity": 0.07},
+        tooltip=folium.GeoJsonTooltip(fields=["cell", "children"], aliases=["Mã ô:", "Trẻ 5–14 tuổi (ước tính):"]),
+    )
 
 
 def greedy_assignment(
@@ -103,7 +123,7 @@ def main(osrm_url: str | None = "http://127.0.0.1:5000") -> int:
     )
     n_school = int(school_mask.sum())
     D = pd.read_csv(PROCESSED / "case1" / "distance_matrix.csv", index_col="commune_id") if osrm_url is None else None
-    bnd = gpd.read_file(PROCESSED / "hanoi_boundaries.geojson")
+    boundaries = gpd.read_file(PROCESSED / "hanoi_boundaries.geojson")
     road = osrm_url is not None
     if road:
         from hanoi_ot.road_routes import build_road_distance_matrix, route_coordinates
@@ -162,7 +182,7 @@ def main(osrm_url: str | None = "http://127.0.0.1:5000") -> int:
     fac_gdf = gpd.GeoDataFrame(
         fac, geometry=gpd.points_from_xy(fac.longitude, fac.latitude), crs="EPSG:4326"
     )
-    bnd = bnd.merge(pop[["commune_id", "children_under_5", "primary_facility"]], on="commune_id")
+    bnd = boundaries.merge(pop[["commune_id", "children_under_5", "primary_facility"]], on="commune_id")
     # Browser map needs display geometry, not survey-level vertex density.
     bnd["geometry"] = bnd.geometry.simplify(0.0003, preserve_topology=True)
 
@@ -294,7 +314,8 @@ def main(osrm_url: str | None = "http://127.0.0.1:5000") -> int:
             tooltip=f"{r.facility_name} ({facility_type})",
         ).add_to(facility_layers[r.layer_key])
 
-    # --- Map 2 (Case 2): sampled children 5-14 + schools, same HTML file. ---
+    # --- Map 2 (Case 2): CCDV grid, sampled children and schools. ---
+    case2_grid_overlay(boundaries, PROCESSED / "case2" / "scenario2_commune_density.csv").add_to(m)
     children_layer = folium.FeatureGroup(
         name="MAP-2: Children aged 5–14 (10,000-point sample, WorldPop 2020)", show=False
     ).add_to(m)
@@ -342,7 +363,7 @@ def main(osrm_url: str | None = "http://127.0.0.1:5000") -> int:
       <b>How to filter layers</b><br>
       1. Use the layer panel in the top-right corner.<br>
       2. <b>Map 1</b> (vaccination): enable population, filter routes by distance, and toggle facility types.<br>
-      3. <b>Map 2</b> (schools): enable sampled children aged 5–14 and schools.<br>
+      3. <b>Map 2</b> (schools): enable <b>Ô lưới CCDV · 500 m</b>, sampled children or schools.<br>
       4. Enable commune centroids to inspect route origins.<br>
       Hover for details; click a facility to view its simulated load.
     </div>
