@@ -49,13 +49,13 @@ def case2_grid_overlay(boundaries: gpd.GeoDataFrame, density_path: Path) -> foli
     communes = boundaries.to_crs(32648).join(density, on="commune_id", validate="one_to_one")
     if communes["children_5_14"].isna().any():
         raise ValueError("Case 2 population estimates are missing for some communes")
-    cells = build_grid_units(communes, cell_size_m=500.0)
+    cells = build_grid_units(communes, cell_size_m=250.0)
     grid = gpd.GeoDataFrame(
         {"cell": [c.unit_id for c in cells], "children": [round(c.population, 1) for c in cells]},
         geometry=[c.geometry for c in cells], crs=communes.crs,
     ).to_crs(4326)
     return folium.GeoJson(
-        grid.to_json(drop_id=True), name="MAP-2: Ô lưới CCDV · 500 m", show=False,
+        grid.to_json(drop_id=True), name="MAP-2: Ô lưới CCDV · 250 m", show=False,
         renderer=JsCode("L.canvas()"),
         style_function=lambda _: {"color": "#0369a1", "weight": 1, "fillOpacity": 0.07},
         tooltip=folium.GeoJsonTooltip(fields=["cell", "children"], aliases=["Mã ô:", "Trẻ 5–14 tuổi (ước tính):"]),
@@ -363,7 +363,7 @@ def main(osrm_url: str | None = "http://127.0.0.1:5000") -> int:
       <b>How to filter layers</b><br>
       1. Use the layer panel in the top-right corner.<br>
       2. <b>Map 1</b> (vaccination): enable population, filter routes by distance, and toggle facility types.<br>
-      3. <b>Map 2</b> (schools): enable <b>Ô lưới CCDV · 500 m</b>, sampled children or schools.<br>
+      3. <b>Map 2</b> (schools): enable <b>Ô lưới CCDV · 250 m</b>, sampled children or schools.<br>
       4. Enable commune centroids to inspect route origins.<br>
       Hover for details; click a facility to view its simulated load.
     </div>
