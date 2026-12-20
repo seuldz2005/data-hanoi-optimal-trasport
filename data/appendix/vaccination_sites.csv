@@ -1,0 +1,478 @@
+﻿id,ten_co_so,dia_chi,lat,lon,do_chinh_xac
+1,Công ty cổ phần dược phẩm FPT Long Châu - Địa điểm kinh doanh Trung tâm tiêm chủng Long Châu 156,"Số 1 Hùng Nguyên, thị trấn Thường Tín, Thường Tín",20.8699659,105.8634359,ward
+2,Trung tâm tiêm chủng vaccine TCVN - Trực thuộc công ty cổ phần dịch vụ y tế HTP Việt Nam,"Số 183 - phố Chùa Thông, phường Sơn Lộc, Sơn Tây",21.1210538,105.4991669,full
+3,Trung tâm tiêm chủng vaccine TCVN - Trực thuộc công ty cổ phần dịch vụ y tế HTP Việt Nam,"Số 123 - tiểu khu Phú Mỹ, thị trấn Phú Xuyên, Phú Xuyên",20.7376511,105.9134045,ward
+4,Công ty cổ phần dược phẩm FPT Long Châu - Địa điểm kinh doanh Trung tâm tiêm chủng Long Châu 168,"Số 07-09-11 Bắc Sơn, thị trấn Chúc Sơn, Chương Mỹ",20.921419,105.7047877,full
+5,Trạm y tế phường Phú Đô,"Tổ dân phố 6, phường Phú Đô, Nam Từ Liêm",21.0166746,105.7700628,ward
+6,Trạm y tế phường Mỹ Đình 2,"Tổ dân phố 3, phường Mỹ Đình 2, Nam Từ Liêm",21.0293213,105.7785243,ward
+8,Trung tâm tiêm chủng chất lượng cao FUFU VAC,"513 Hà Huy Tập, xã Yên Viên, Gia Lâm",21.0516399,105.8787541,area
+9,Công ty cổ phần dược phẩm FPT Long Châu - Địa điểm kinh doanh Trung tâm tiêm chủng Long Châu 161,"Số 39 đường Tây cao tốc, thôn Bầu, xã Kim Chung, Đông Anh",21.11569,105.779028,ward
+10,Trung tâm tiêm chủng vắc xin dịch vụ VIETCARE,"Lô TT56-TT57 khu đấu giá Ngũ Hiệp, xã Tứ Hiệp, Thanh Trì",20.9446726,105.8555904,ward
+11,Trung tâm tiêm chủng VIETCARE Thạch Bàn- Công ty Cổ phần tập đoàn DNG,"Số 36 đường Thạch Bàn, phường Thạch Bàn, Long Biên",21.0259891,105.9096319,full
+12,Phòng tiêm chủng Bệnh viện Đại học quốc gia Hà Nội,"Số 182 Lương Thế Vinh, phường Thanh Xuân Bắc, Thanh Xuân",20.9938462,105.7988273,ward
+13,Công ty cổ phần dược phẩm FPT Long Châu - Địa điểm kinh doanh Trung tâm tiêm chủng Long Châu 174,"Số 305-307 Bình Đà, thôn Chợ, xã Bình Minh, Thanh Oai",21.1778858,105.4501774,ward
+14,Trung tâm tiêm chủng vắc xin 103 Quốc Oai-Chi nhánh-PKĐK 103 Quốc Oai -Công ty TNHH TM&XD Hiền Thơ,"274-276 Phố Huyện, thị trấn Quốc Oai, Quốc Oai",21.0019345,105.6302164,ward
+15,Bệnh viện Nhi Hà Nội,"Đường Nguyễn Trác, phường Yên Nghĩa, Hà Đông",20.9499151,105.7372532,ward
+16,Phòng tiêm chủng GSD Việt Nam trực thuộc Công ty TNHH GSD Việt Nam,"TT2-26 khu đấu giá Tứ Hiệp, xã Tứ Hiệp, Thanh Trì",20.9446726,105.8555904,ward
+17,Trung tâm tiêm chủng Gióng Đông Yên - Công ty Cổ phần GIONG Viet Nam,"Xóm Mới, xã Đông Yên, Quốc Oai",20.9924146,105.6401518,area
+18,Trung tâm tiêm chủng Gióng Tâm An - Công ty Cổ phần GIONG Viet Nam,"Xóm 3 thôn Cổ Điển, xã Hải Bối, Đông Anh",21.1538329,105.8516744,area
+19,Trung tâm tiêm chủng vắc xin Nam Từ Liêm,"86-88 phố Nhổn, phường Tây Tựu, Bắc Từ Liêm",21.0730119,105.7613958,area
+20,Trung tâm tiêm chủng vắc xin Nam Từ Liêm- cơ sở Tam Hiệp,"18 dốc nhà máy đường Tam Hiệp, xã Tam Hiệp, Phúc Thọ",21.1096017,105.5395353,area
+21,Bệnh viện đa khoa huyện Phúc Thọ,"Thị trấn Phúc Thọ, Phúc Thọ",21.107976,105.5392582,full
+22,Phòng tiêm chủng vắc xin Kim Anh,"83 thôn Mai Châu, xã Đại Mạch, Đông Anh",21.11569,105.779028,ward
+23,Địa điểm kinh doanh VNVC Sóc Sơn- Công ty CP Vacxin Việt Nam,"Khu đấu giá, tổ 1, thị trấn Sóc Sơn, Sóc Sơn",21.2575735,105.8519156,ward
+24,Công ty cổ phần dược phẩm FPT Long Châu - Địa điểm kinh doanh Trung tâm tiêm chủng Long Châu 165,"Số 1 phố Sài Đồng, tổ 8, phường Phúc Đồng, Long Biên",21.0358807,105.9105357,street
+25,Bệnh viện đa khoa Đức Giang,"Số 54 Trường Lâm, phường Đức Giang, Long Biên",21.0602793,105.8938304,ward
+26,PKĐK JAPAN GREEN Việt Nam trực thuộc Công ty TNHH JAPAN GREEN Việt Nam,"Tầng 1, 2 tòa nhà Lạc Hồng Lotus 1- N01-T5 đường Hoàng Minh Thảo, phường Xuân Tảo, Bắc Từ Liêm",21.0730119,105.7613958,area
+27,Bệnh viện Quân y 354,"Số 120 Đốc Ngữ, phường Vĩnh Phúc, Ba Đình",21.0400764,105.8120455,full
+28,Khoa Sản - BVĐK huyện Gia Lâm,"Khu đô thị mới, thị trấn Trâu Quỳ, Gia Lâm",21.0076419,105.9372958,ward
+29,Công ty cổ phần dược phẩm FPT Long Châu - Địa điểm kinh doanh Trung tâm tiêm chủng Long Châu 179,"Số 2E ngõ 34 đường Xuân La, phường Xuân La, Tây Hồ",21.0638463,105.8064518,ward
+30,Trung tâm tiêm chủng Gióng Ngọc Lâm - Công ty Cổ phần GIONG Viet Nam,"Số 8 ngõ 61 Nguyễn Sơn, phường Ngọc Lâm, Long Biên",21.0455068,105.8691113,ward
+31,Công ty cổ phần dược phẩm FPT Long Châu - Địa điểm kinh doanh Trung tâm tiêm chủng Long Châu 165,"Số 1 phố Sài Đồng, tổ 8, phường Phúc Đồng, Long Biên",21.0358807,105.9105357,street
+32,Bệnh viện Phụ sản Trung ương,"Số 1 Triệu Quốc Đạt, phường Trần Hưng Đạo, Hoàn Kiếm",21.0237707,105.8440535,ward
+33,Công ty cổ phần dược phẩm FPT Long Châu - Địa điểm kinh doanh Trung tâm tiêm chủng Long Châu 200,"Thôn Nội Đồng, xã Đại Thịnh, Mê Linh",21.1854352,105.7174441,ward
+34,Bệnh viện đa khoa Chữ Thập Xanh,"Số 33 đường Nguyễn Hoàng, phường Mỹ Đình 2, Nam Từ Liêm",21.0293213,105.7785243,ward
+35,Bệnh viện Bạch Mai,"Số 78 Giải Phóng, Đống Đa",20.9997135,105.8405694,full
+36,Khoa Tiêm chủng - BVĐK Hà Đông,"Số 2 Bế Văn Đàn, Quang Trung, Hà Đông",20.9727074,105.7777963,ward
+37,Khoa Phụ sản - BVĐK Hà Đông,"Số 2 Bế Văn Đàn, Quang Trung, Hà Đông",20.9727074,105.7777963,ward
+38,Phòng tiêm chủng dịch vụ POLYVAC - Gia Lâm thuộc Trung tâm Nghiên cứu Sản xuất vắc xin và Sinh phẩm y tế,"Ô TT 19-21, khu đấu giá, thị trấn Trâu Quỳ, Gia Lâm",21.0076419,105.9372958,ward
+39,Địa điểm kinh doanh VNVC The West Cầu Giấy- Công ty CP Vacxin Việt Nam,"Tầng 2 TTTM-DV Toàn nhà The West, số 265 đường Cầu Giấy, phường Dịch Vọng Hậu, Cầu Giấy",21.0398247,105.7902523,street
+40,Trung tâm tiêm chủng Gióng Chi Đông - Công ty Cổ phần GIONG Viet Nam,"Ki ốt số 01, lô đất số 49G, KCN Quang Minh, thị trấn Quang Minh, Mê Linh",21.1568599,105.7333502,area
+41,Bệnh xá Nhà máy Z125/Tổng cục CNQP,"Xã Phù Minh, Sóc Sơn",21.2024572,105.8135718,full
+42,Trạm Y tế xã Võng Xuyên,"Thôn Bảo Lộc 1, xã Võng Xuyên, Phúc Thọ",21.1320485,105.5606712,ward
+43,Trạm Y tế xã Hát Môn,"Thôn 6, xã Hát Môn, Phúc Thọ",21.125906,105.6181623,ward
+44,Trạm Y tế xã Thanh Đa,"Thôn Phú Đa, xã Thanh Đa, Phúc Thọ",21.1096017,105.5395353,area
+45,Trạm Y tế xã Hiệp Thuận,"Thôn Hiệp Thuận 2, xã Hiệp Thuận, Phúc Thọ",21.1096017,105.5395353,area
+46,Trạm Y tế xã Tam Hiệp,"Thôn 3, xã Tam Hiệp, Phúc Thọ",21.1096017,105.5395353,area
+47,Trạm Y tế xã Liên Hiệp,"Thôn 3, xã Liên Hiệp, Phúc Thọ",21.1096017,105.5395353,area
+48,Trạm Y tế xã Ngọc Tảo,"Thôn 4, xã Ngọc Tảo, Phúc Thọ",21.0986555,105.6008044,ward
+49,Trạm Y tế xã Phụng Thượng,"Thôn 4, xã Phụng Thượng, Phúc Thọ",21.0936187,105.585193,full
+50,Trạm Y tế xã Phúc Hoà,"Thôn 1, xã Phúc Hoà, Phúc Thọ",21.1096168,105.5575678,ward
+51,Trạm Y tế xã Long Xuyên,"Thôn Phù Long 1, xã Long Thượng, Phúc Thọ",21.1259437,105.598013,ward
+52,Trạm Y tế xã Trạch Mỹ Lộc,"Thôn Thuần Mỹ, xã Trạch Mỹ Lộc, Phúc Thọ",21.1022763,105.5274935,ward
+53,Trạm Y tế xã Thượng Cốc,"Thôn Kim Lũ, xã Long Thượng, Phúc Thọ",21.1259437,105.598013,ward
+54,Trạm Y tế xã Tích Giang,"Thôn 3, xã Tích Lộc, Phúc Thọ",21.1147006,105.5143753,ward
+55,Trạm Y tế xã Tam Thuấn,"Thôn Nội 1, xã Tam Thuấn, Phúc Thọ",21.1096017,105.5395353,area
+56,Trạm Y tế xã Sen Phương,"Thôn 3, xã Sen Phương, Phúc Thọ",21.1096017,105.5395353,area
+57,Trạm Y tế Thị trấn Phúc Thọ,"Tổ dân phố số 2, thị trấn Phúc Thọ, Phúc Thọ",21.107976,105.5392582,full
+58,Trạm Y tế xã Xuân Đình,"Thôn Cựu Lục, xã Xuân Đình, Phúc Thọ",21.1441659,105.5696729,ward
+59,Trạm Y tế xã Vân Phúc,"Thôn 3, xã Vân Phúc, Phúc Thọ",21.1096017,105.5395353,area
+60,Trạm Y tế xã Vân Nam,"Thôn 4, xã Vân Nam, Phúc Thọ",21.1096017,105.5395353,area
+61,Trạm Y tế xã Vân Hà,"Thôn Bãi Đồn, xã Nam Hà, Phúc Thọ",21.1320485,105.5606712,ward
+62,Trạm Y tế xã Thọ Lộc,"Thôn Thượng Lộc, xã Tích Lộc, Phúc Thọ",21.1147006,105.5143753,ward
+63,Phòng tiêm chủng dịch vụ TTYT huyện Phúc Thọ,"TDP số 6, thị trấn Phúc Thọ, Phúc Thọ",21.107976,105.5392582,ward
+64,VNVC Thường Tín - Công ty CP Vacxin Việt Nam,"số 112 đường Trần Lư, Thị trấn Thường Tín, Thường Tín",20.8699659,105.8634359,ward
+65,HKD dịch vụ Tiêm chủng SUNNYCARE - Quốc Oai,"Thửa 39 lô DV2 khu đất dịch vụ CEO, xã Sài Sơn, Quốc Oai",21.0168378,105.6481839,ward
+66,Phòng khám đa khoa H Plus International Medical center trực thuộc công ty TNHH Y tế H Plus,"TầnG 7 và tầng 8 Lotte Mall Hà Nội, 272 Võ Chí Công, Phú Thượng, Tây Hồ",21.0759595,105.8122137,street
+67,Bệnh viện Quân Y 103,"số 261 Phùng Hưng, Phúc La, Hà Đông",20.967467,105.7885789,full
+68,Phòng tiêm chủng vắc xin dịch vụ Hà An thuộc Công ty TNHH Vắc xin dịch vụ Hà An,"ô 9 lô 6 Đền Lừ 1, Hoàng Văn Thụ, Hoàng Mai",20.980113,105.860244,full
+69,Trung tâm tiêm chủng vắc xin Tâm Việt - Địa điểm kinh doanh số 1 - Công ty TNHH Công nghệ và Dịch vụ Tâm Việt,"Số 170-172, đường tỉnh lộ 419, thôn Đoan Nữ, xã An Mỹ, Mỹ Đức",20.6988193,105.750568,ward
+70,Bệnh viện Hữu Nghị,"Số 1 Trần Khánh Dư, phường Bạch Đằng",21.0154973,105.8617295,full
+71,"Đơn vị tư vấn và tiêm chủng vắc xin, Viện Y học nhiệt đới Bạch Mai, Bệnh viện Bạch Mai","Số 78 Giải Phóng, Đống Đa",20.9997135,105.8405694,full
+72,VNVC Thạch Thất - Công ty CP Vacxin Việt Nam,"Thôn 84 xã Kim Quan, Thạch Thất",21.0664645,105.5619171,area
+73,Trung tâm tiêm chủng vacxin Hoàn Mỹ - Công ty TNHH vacxin Hà Nội,"Xóm 1 Thụy Khuê Sài Sơn, Quốc Oai",20.9924146,105.6401518,area
+74,Trung tâm tiêm chủng vaccine TCVN - Trực thuộc công ty cổ phần dịch vụ y tế HTP Việt Nam,"Sô 123 Tiểu khu Phú Mỹ, thị trấn Phú Xuyên, Phú Xuyên",20.7376511,105.9134045,ward
+75,Trung tâm tiêm chủng vắc xin và tư vấn dinh dưỡng Nam Hưng - Trực thuộc Công ty CP dược Nam Hưng,"Sô 123 Tiểu khu Phú Mỹ, thị trấn Phú Xuyên, Phú Xuyên",20.7376511,105.9134045,ward
+76,Trung tâm tiêm chủng Tokyo Vaccine Center - Công ty TNHH Wakasa Việt Nam,"Lô T235, tầng 2, Trung tâm thương mại AEON MALL Hà Đông, phường Dương Nội, Hà Đông",20.9878743,105.7525246,ward
+77,Trung tâm tiêm chủng Tokyo Vaccine Center - Công ty TNHH Wakasa Việt Nam,"Lô T235, tầng 2, Trung tâm thương mại AEON MALL Hà Đông, phường Dương Nội, Hà Đông",20.9878743,105.7525246,ward
+78,Trung tâm tiêm chủng chất lượng cao SVC Sóc Sơn - Công ty TNHH Y tế và DVTM Quang Minh,"Số nhà 15, Phố Mã, thôn Phù Mã xã Phù Linh, Sóc Sơn",21.2597163,105.8508041,area
+79,Phòng khám đa khoa SAKURA trực thuộc Công ty TNHH Liên kết Y tế Nhật Việt,"Số 65 phố Trịnh Công Sơn phường Nhật Tân, Tây Hồ",21.0774175,105.8171115,full
+80,Công ty Cổ phần dược phẩm FPT Long Châu - Địa điểm kinh doanh Trung tâm tiêm chủng Long Châu 31,"Số 33 đường Tây Mỗ, Nam Từ Liêm",21.0016599,105.7507217,full
+81,Trung tâm tiêm chủng HNVC Victory An Khánh thuộc Công ty cổ phần vắc xin Hà Nội,"Kiot số 02 – Đơn nguyên 1- Toà nhà T2 – Chung cư Thăng Long Victory An Khánh, Hoài Đức",21.0228962,105.7035484,area
+82,Địa điểm kinh doanh VNVC Ba Vì – Công ty cổ phần vacxin Việt Nam,"Số 532 Phố Nả, thôn Vĩnh Phệ, xã Chu Minh, Ba Vì",21.114733,105.361997,ward
+83,Địa điểm kinh doanh VNVC Ứng Hòa– Công ty cổ phần vacxin Việt Nam,"Số 61 thôn Thanh Ấm, thị trấn Vân Đình, Ứng Hòa",20.6924103,105.8404686,area
+84,Công ty CP Dược phẩm FPT Long Châu-Địa điểm kinh doanh Trung tâm Tiêm chủng Long Châu 219,"Số 137 Lạc Long Quân, phường Nghĩa Đô, Cầu Giấy",21.0477874,105.8009106,ward
+85,Công ty CP Dược phẩm FPT Long Châu-Địa điểm kinh doanh Trung tâm Tiêm chủng Long Châu 218,"SH0104-SH0204, tòa Park 7, KĐT Vinhomes Time City Park Hill, số 25 ngõ 13, đường Lĩnh Nam, phường Mai Động, Hoàng Mai",20.9705285,105.8417959,ward
+86,Trung tâm tiêm chủng vắc xin Gia Lâm trực thuộc Công ty TNHH TM và DV Y tế Thuận An,"Số 270 đường Ỷ Lan, xã Đặng Xá, Gia Lâm",21.0303813,105.9596124,ward
+87,Phòng tiêm chủng vắc xin Việt Đức – Yên Viên trực thuộc Công ty Cổ phần vắc - xin Bắc Ninh,"Số 660 Hà Huy Tập, xã Yên Viên, Gia Lâm",21.0516399,105.8787541,area
+88,Công ty cổ phần dược phẩm FPT Long Châu - Địa điểm kinh doanh Trung tâm tiêm chủng Long Châu 217,"Tầng 1 toà CT7G, Khu đô thị mới Dương Nội, phường Dương Nội, Hà Đông",20.9878743,105.7525246,ward
+89,Trung tâm tiêm chủng Hoà Lạc trực thuộc Công ty Cổ phần thương mại và dịch vụ y tế Hoà Lạc,"Thôn 4, xã Thạch Hoà, Thạch Thất",21.0664645,105.5619171,area
+90,Địa điểm kinh doanh: Trung tâm tiêm chủng chất lượng cao SVC Hồng Kỳ - Công ty TNHH Y tế và DVTM Quang Minh,"Số 190 đường 35 thôn Đồng Thố, xã Hồng Kỳ, Sóc Sơn",21.2597163,105.8508041,area
+91,Trung tâm tiêm chủng chất lượng cao Sóc Sơn – SVC,"số nhà 15 phố Mã, xã Phù Linh, Sóc Sơn",21.2860431,105.8321105,ward
+92,Trung tâm tiêm chủng SVC - Hồng Kỳ,"Số 190 đường 35 thôn Đồng Thố, xã Hồng Kỳ, Sóc Sơn",21.2597163,105.8508041,area
+94,Bệnh viện đa khoa Đông Anh,Tổ 1 – xã Đông Anh,21.1104815,105.8757685,full
+95,Hộ Kinh doanh Trung tâm tiêm chủng Gia Lâm,"Địa chỉ công bố cũ: Số 606 Tổ dân phố Toàn Thắng, Lệ Chi, Gia Lâm",21.0502003,106.0099782,ward
+96,Công ty CPDV Tiêm chủng Hà Nội - Cơ sở số 19- VHN CARE Sinh Đức,"Nhà ông Nguyễn Sinh Hoa, tầng 3, số nhà 16, đường 419 khu phú Săn, thị trấn Liên Quan, Thạch Thất",21.054742,105.5762987,ward
+97,Công ty CP Dược phẩm FPT Long Châu - Địa điểm kinh doanh Trung tâm tiêm chủng Long Châu 05,"Địa chỉ công bố cũ: Tầng 2 +3 số 129 đường Lạc Long Quân, Tổ 6, phường Nghĩa Đô, quận Cầu Giấy",21.0424289,105.7825882,street
+98,Phòng tiêm chủng MEDIVAC,"Địa chỉ công bố cũ: SH07, toà nhà 05, Ecohome 3, phường Đông Ngạc, Bắc Từ Liêm",21.0849089,105.7842909,street
+99,Công ty Cổ phần Y học MediVac VN,"SH07, toà nhà 05, Ecohome 3, phường Đông Ngạc",21.0849089,105.7842909,ward
+100,Trung tâm tiêm chủng dịch vụ VHN Care Hà Đông thuộc Công ty cổ phần dịch vụ tiêm chủng Hà Nội,"Tầng 1, số nhà LK4-3, Khu đô thị mới Văn Khê, phường La Khê, quận Hà Đông",20.9540708,105.7600855,area
+101,Trạm Y tế xã Phù Đổng,"515 Hà Huy Tập, xã Phù Đổng",21.078906,105.9082266,full
+102,Điểm Y tế Du Nghệ,"TDP Du Nghệ, xã Quốc Oai",21.0082475,105.6472365,area
+103,Trạm Y tế Xã Đông Anh,Thôn Đàn Dị - xã Đông Anh - Thành phố Hà Nội,21.1419119,105.8543267,full
+104,Điểm trạm Song Phương,"Thôn 3, đường Nguyễn Viết Thứ, xã Sơn Đông, Hà Nội",21.0174989,105.6973091,full
+105,Trạm Y tế phường Yên Nghĩa,"Đường Quyết Thắng, tổ 8, phường Yên Nghĩa, Hà Nội",20.9499151,105.7372532,area
+106,Trạm Y tế phường Tây Tựu,"Số 55 phố Đăm, phường Tây Tựu, Hà Nội",21.0680263,105.7307314,full
+107,Điểm y tế Hoà Nam,"Thôn Đinh Xuyên, Hoà xã Hoà Xá, TP Hà Nội",20.9963461,105.5420647,area
+108,Trạm Y tế phường Xuân Đỉnh,"Số 2 ngõ 205 đường Xuân Đỉnh, phường Xuân Đỉnh, TP Hà Nội",21.070112,105.7956247,full
+109,Điểm y tế Bồ Đề - Phòng khám đa khoa Bồ Đề,"Số 99 phố Bồ Đề, phường Bồ Đề",21.0361243,105.8741566,full
+111,Điểm Y tế Nam Triều,"Thôn Phong Triều, Xã Phú Xuyên",20.7633442,105.9226694,area
+112,Điểm Y tế Châu Can,"Thôn Cổ Châu, Xã Chuyên Mỹ",20.7154958,105.8812018,area
+113,Điểm y tế Thạch Bàn,"Phố Đồng Dinh, phường Long Biên, Tp Hà Nội",21.0227777,105.9137417,full
+114,Điểm y tế Ngũ Hiệp,Tự Khoát- Nam Phù- Hà Nội,20.9215679,105.8599263,full
+117,Trạm Y tế xã Vân Đình,"Số 3, Thanh ấm, xã Vân Đình, Thành phố Hà Nội",20.7250414,105.7723667,full
+118,Điểm Y tế Việt Hưng,"Số 83, ngõ 139 phố Hoa Lâm, phường Việt Hưng",21.0637621,105.9058988,full
+121,Trạm y tế Phú Cát,"Thôn Bạch Thạch, xã Phú Cát, TP Hà Nội",20.9492243,105.5565077,area
+122,Điểm y tế Đồng Nhân,"Số 2 Hương Viên, phường Hai Bà Trưng, Hà Nội.",21.0128242,105.855868,full
+123,Điểm Trạm Y tế xã Ô Diên,Số 1 - đường Phan Xích - xã Ô Diên - TP Hà Nội,21.094258,105.7000663,full
+124,Điểm Y tế Thị trấn Phùng,Số 133 – Phố Phùng Hưng – Xã Đan Phượng – Hà Nội,21.086755,105.6574693,full
+126,Trạm Y tế xã Hồng Sơn,"Số 10, Ngõ 36, Đường 419 (Hồng Sơn), thôn Thượng, xã Hồng Sơn, TP Hà Nội",20.7174717,105.7266624,street
+127,Điểm y tế Lê Thanh,"Số 4, ngõ 97, đường Lê Thanh 2, Thôn Áng Hạ - xã Hồng Sơn, TP Hà Nội",20.738329,105.7167987,area
+129,Trạm y tế xã Phượng Dực,Phượng Vũ- Phượng Dực -Thành phố Hà Nội,20.7982782,105.8496957,full
+130,Điểm tiêm chủng tại Trạm Y tế xã Hưng Đạo,Thôn 5 – Xã Hưng Đạo – Thành Phố Hà Nội,20.9725764,105.6757513,full
+131,Trạm y tế xã Ứng Hòa,Thôn Mỹ Cầu - Xã Ứng Hòa – TP Hà Nội,20.7072854,105.839795,full
+132,Điểm y tế Quỳnh Mai,"Số 12 phố 8/3 phường Bạch Mai, TP Hà Nội",21.0037875,105.8531258,full
+133,Điểm Y tế Giai Lạc,"Thôn Giai Lạc 3, Xã Quang Minh, TP Hà Nội",21.1988786,105.7528702,area
+134,Phòng tiêm chủng dịch vụ - TYT xã Trung Giã,"Thôn 5, xã Trung Giã, TP Hà Nội",21.3314675,105.8324511,full
+136,Trạm Y tế xã Nội Bài,"Thôn Thạch Lỗi, xã Nội Bài, TP Hà Nội",21.2359298,105.7734218,area
+137,Điểm y tế Tây Đằng,"Thôn Đông, Quảng Oai, HN",21.1731261,105.466996,full
+138,Trạm y tế Yên Xuân,"Thôn 4, Tiến Xuân - Xã Yên Xuân - Tp Hà Nội",20.9901798,105.5183908,area
+139,Điểm Trạm Y tế phường Nghĩa Đô 1,"Nhà B2 Khu tập thể Nghĩa Tân, phường Nghĩa Đô, TP Hà Nội",21.0432977,105.7943681,area
+141,Phòng tiêm chủng dịch vụ - Trạm Y tế xã Hoài Đức,"Thôn Lũng Kên, xã Hoài Đức, TP Hà Nội",21.0630487,105.7061118,area
+142,Trạm Y tế xã Tiến Thắng,"Thôn Văn Lôi, xã Tiến Thắng, TP Hà Nội",21.2012852,105.6995212,full
+144,Trạm y tế xã Hòa Lạc,Thôn 1 – Xã Hòa Lạc – Thành phố Hà Nội,21.0135176,105.5067601,full
+145,Trạm Y tế xã Thạch Thất,"Số 05, đường 419, thôn Phú Nghĩa, xã Thạch Thất, TP. Hà Nội",21.0664645,105.5619171,ward
+146,Trạm Y tế xã Sóc Sơn,"Tổ 4, xã Sóc Sơn, TP Hà Nội",21.2453317,105.849765,full
+147,Trạm Y tế xã Tây Phương,"Thôn Thái Hòa, xã Tây Phương, thành phố Hà Nội",21.0403672,105.6115604,ward
+149,Trạm Y tế phường Đông Ngạc,"Số 46 đường Đông Thắng, phường Đông Ngạc, TP Hà Nội",21.0854169,105.7806375,full
+150,TRẠM Y TẾ PHƯỜNG ĐẠI MỖ,Số 74 đường Trung Văn – phường Đại Mỗ – thành phố Hà Nội,20.9894811,105.78935,full
+152,Điểm Y tế Minh Phú,Thôn Thanh Sơn – Xã Kim Anh – Tp Hà Nội,21.3527389,105.8282937,full
+153,Điểm Trạm Y tế,"Thôn phú Đa 1, xã Hạ Bằng,thành phố Hà Nội",21.0062505,105.5532348,ward
+155,Điểm Đông Mỹ,Thôn 1 Đông Mỹ- xã Nam Phù- TP Hà Nội,20.9199255,105.8739951,full
+156,Điểm Y tế Cầu Diễn,"96 Nguyễn Văn Giáp, phường Từ Liêm, TP Hà Nội",21.0115663,105.7613681,full
+157,Trạm Y tế phường Dương Nội,"số 6 ngõ 118 đường Chùa Võ, tổ dân phố Hoàng Văn Thụ, phường Dương Nội, TP Hà Nội.",20.9752796,105.7510178,ward
+158,Trạm Y tế Thuận An,Số 191 Dương Đức Hiền – xã Thuận An – TP. Hà Nội,21.0250156,105.9786193,full
+160,Điểm trạm Y tế An Khánh,"Thôn Vân Lũng, xã An Khánh, TP Hà Nội",21.0075125,105.7121404,full
+161,Trạm Y tế xã Bát Tràng,Số 348- Đa Tốn- xã Bát Tràng - TP. Hà Nội,20.9862042,105.930004,full
+162,Điểm Y tế Phù Đổng,Thôn Phù Đổng 2 – Xã Phù Đổng – Tp Hà Nội,21.0607687,105.9518839,full
+163,Điểm Y tế Dũng Tiến,"Thôn Ba Lăng, xã Thượng Phúc, TP Hà Nội",20.8121896,105.8503399,full
+164,Phòng tiêm chủng - Trạm Y tế Thanh Oai,Phố Kim Bài - Xã Thanh Oai - Tp Hà Nội,20.8586272,105.7654767,full
+165,Trạm Y tế Thượng Cát,"Phố Kỳ Vũ, Thượng Cát, TP Hà Nội",21.087194,105.7347548,full
+166,Điểm Trạm Y tế xã Vật Lại,Thôn Vật Lại 3- xã Vật Lại- Tp Hà Nội,21.2018486,105.4092543,full
+167,Trạm Y tế phường Phúc Lợi,"Ngõ 557 đường Nguyễn Văn Linh, phường Phúc Lợi, TP Hà Nội",21.0322318,105.9112739,full
+169,Điểm Y tế Thanh Lương,"số 08, ngõ 130 đường Nguyễn Khoái, phường Vĩnh Tuy, TP Hà Nội",21.0076695,105.8663326,full
+170,Trạm Y tế phường Phú Diễn,"Số 224 đường Phú Diễn, phường Phú Diễn, thành phố Hà Nội",21.0534907,105.763854,full
+171,Trạm Y tế Kiều Phú (trụ sở chính),Thôn Đại Phu – xã Kiều Phú – thành phố Hà Nội.,21.0010506,105.6218221,full
+173,Điểm y tế Trung Hưng,"Số 49, Vân Gia, phường Sơn Tây, thành phố Hà Nội",21.1350788,105.4949905,full
+174,Trạm Y tế xã Đoài Phương,"Thôn Thống Nhất, xã Đoài Phương, TP Hà Nội",21.0639642,105.4949079,area
+175,Điểm Trạm Y tế phường Lĩnh Nam,Số 11 ngõ 685 đường Lĩnh Nam- Phường Lĩnh Nam- Hà Nội,20.9794673,105.8910312,full
+176,Trạm Y tế phường Hoàng Liệt,"Số 1, ngõ 2, phường Hoàng Liệt, Hà Nội",20.9570425,105.8268423,full
+178,Trạm Y tế phường Phương Liệt,Số 5 phố Phương Liệt - Phường Phương Liệt - Thành phố Hà Nội,20.9956843,105.8401268,full
+179,Điểm trạm y tế Thụy Khuê,"271 Thụy Khuê, phường Tây Hồ, tp Hà Nội",21.0430646,105.8218397,full
+180,PHÒNG TIÊM CHỦNG DỊCH VỤ TRẠM Y TẾ PHƯỜNG TÂY HỒ,"695 Lạc Long Quân, phường Tây Hồ, tp Hà Nội",21.079656,105.8162986,full
+181,Trạm Y tế phường Phú Thượng,"Số 3 phố Phú Gia, phường Phú Thượng, Thành phố Hà Nội",21.0891837,105.8086355,full
+182,Trạm Y tế phường Yên Hoà,"Số 77 ngõ 189 Nguyễn Ngọc Vũ, phường Yên Hoà, TP Hà Nội",21.0101419,105.8071341,full
+184,Trạm Y tế phường Vĩnh Hưng,140 phố Vĩnh Hưng – phường Vĩnh Hưng – Thành phố Hà Nội,20.9936819,105.8798456,full
+185,Điểm trạm Y tế Yên Sở,"Số 12 phố Yên Sở, phường Hoàng Mai, Hà Nội",20.9667742,105.8700792,full
+186,Trạm y tế xã Xuân Mai,Thôn Tiên Xuân – Xã Xuân Mai – TP Hà Nội,20.8781556,105.5775809,full
+188,Phòng tiêm chủng dịch vụ - TYT phường Chương Mỹ,"Tổ dân phố Nội An, Phường Chương Mỹ, Thành phố Hà Nội",20.9230945,105.7036533,full
+189,Điểm Y tế Tân Mai,Ngõ 389 Trương Định phường Tương Mai Tp Hà Nội,20.9871219,105.8461191,full
+190,Điểm Trạm Phú Lãm,"Số 3 đường Quang Lãm, Tổ 4A, phường Phú Lương, Hà Nội",20.9384472,105.7718521,area
+191,Trạm Y tế phường Yên Sở,Cổ Điển B – phường Yên Sở – Thành phố Hà Nội,20.9449535,105.8545551,full
+192,Điểm Y tế Định Công Hạ,Số 58 Định Công Hạ - Phường Định Công -Tp Hà Nội,20.9810578,105.8303432,full
+193,Điểm Trạm Y tế Phan Chu Trinh,Số 34 phố Phan Chu Trinh - Cửa Nam - TP Hà Nội,21.0234978,105.8567352,full
+194,Điểm tiêm chủng các loại vắc xin dịch vụ,Số 101 phố Quán Thánh – phường Ba Đình – Thành phố Hà Nội,21.0426296,105.8397096,full
+195,Điểm Trạm Y tế Ngọc Hà thứ nhất,Số 191-193 Đội Cấn – Phường Ngọc Hà – Thành phố Hà Nội,21.0379298,105.8127976,full
+196,Điểm Trạm Y tế,87-89 Thuốc Bắc – Phường Hoàn Kiếm- Thành Phố Hà Nội,21.0345966,105.8481001,full
+197,Trạm Y tế Kiều Phú (trụ sở chính),Thôn Đại Phu – xã Kiều Phú – thành phố Hà Nội.,21.0010506,105.6218221,full
+199,Điểm y tế Trung Hưng,"Số 49, Vân Gia, phường Sơn Tây, thành phố Hà Nội",21.1350788,105.4949905,full
+200,Trạm Y tế xã Đoài Phương,"Thôn Thống Nhất, xã Đoài Phương, TP Hà Nội",21.0639642,105.4949079,area
+201,Điểm Trạm Y tế phường Lĩnh Nam,Số 11 ngõ 685 đường Lĩnh Nam- Phường Lĩnh Nam- Hà Nội,20.9794673,105.8910312,full
+202,Trạm Y tế phường Hoàng Liệt,"Số 1, ngõ 2, phường Hoàng Liệt, Hà Nội",20.9570425,105.8268423,full
+204,Trạm Y tế phường Phương Liệt,Số 5 phố Phương Liệt - Phường Phương Liệt - Thành phố Hà Nội,20.9956843,105.8401268,full
+205,Điểm trạm y tế Nhật Tân,"127 Trịnh Công Sơn, phường Tây Hồ, tp Hà Nội",21.07741,105.8173448,full
+206,PHÒNG TIÊM CHỦNG DỊCH VỤ TRẠM Y TẾ PHƯỜNG TÂY HỒ,"695 Lạc Long Quân, phường Tây Hồ, tp Hà Nội",21.079656,105.8162986,full
+207,Trạm Y tế phường Phú Thượng,"Số 3 phố Phú Gia, phường Phú Thượng, Thành phố Hà Nội",21.0891837,105.8086355,full
+208,Trạm Y tế phường Yên Hoà,"Số 77 ngõ 189 Nguyễn Ngọc Vũ, phường Yên Hoà, TP Hà Nội",21.0101419,105.8071341,full
+210,Trạm Y tế phường Vĩnh Hưng,140 phố Vĩnh Hưng – phường Vĩnh Hưng – Thành phố Hà Nội,20.9936819,105.8798456,full
+211,Điểm trạm Y tế Yên Sở,"Số 12 phố Yên Sở, phường Hoàng Mai, Hà Nội",20.9667742,105.8700792,full
+212,Trạm y tế xã Xuân Mai,Thôn Tiên Xuân – Xã Xuân Mai – TP Hà Nội,20.8781556,105.5775809,full
+214,Phòng tiêm chủng dịch vụ - TYT phường Chương Mỹ,"Tổ dân phố Nội An, Phường Chương Mỹ, Thành phố Hà Nội",20.9230945,105.7036533,full
+215,Điểm Y tế Tân Mai,Ngõ 389 Trương Định phường Tương Mai Tp Hà Nội,20.9871219,105.8461191,full
+216,Điểm Trạm Phú Lãm,"Số 3 đường Quang Lãm, Tổ 4A, phường Phú Lương, Thành phố Hà Nội",20.9384472,105.7718521,area
+217,Trạm Y tế phường Yên Sở,Cổ Điển B – phường Yên Sở – Thành phố Hà Nội,20.9449535,105.8545551,full
+218,Điểm Y tế Định Công Hạ,Số 58 Định Công Hạ - Phường Định Công -Tp Hà Nội,20.9810578,105.8303432,full
+219,Điểm Trạm Y tế Phan Chu Trinh,Số 34 phố Phan Chu Trinh - Cửa Nam - TP Hà Nội,21.0234978,105.8567352,full
+220,Điểm tiêm chủng các loại vắc xin dịch vụ,Số 101 phố Quán Thánh – phường Ba Đình – Thành phố Hà Nội,21.0426296,105.8397096,full
+221,Điểm Trạm Y tế Ngọc Hà thứ nhất,Số 191-193 Đội Cấn – Phường Ngọc Hà – Thành phố Hà Nội,21.0379298,105.8127976,full
+222,Điểm Trạm Y tế,87-89 Thuốc Bắc – Phường Hoàn Kiếm- Thành Phố Hà Nội,21.0345966,105.8481001,full
+223,Hộ Kinh doanh phòng khám đa khoa Nguyên Minh Hoàng,"BT Song Lập HA 03-122 Khu đô thị Vinhome Ocean Park, Xã Kiêu Kỵ, huyện Gia Lâm, TP Hà Nội",21.0237594,105.9397851,area
+224,Công ty TNHH Dược phẩm Nguyên Minh Hoàng,"BT Song Lập HA 03-122 Khu đô thị Vinhome Ocean Park, Gia Lâm, TP Hà Nội",21.0516399,105.8787541,area
+226,Phòng khám đa khoa 50C Hàng Bài,"50C Hàng Bài, phường Cửa Nam, TP Hà Nội",21.0221261,105.8514595,full
+227,Trạm Y tế xã Dân Hoà,"Số 23 đường Liên Xã, xã Dân Hoà, TP Hà Nội",20.8042627,105.8111237,full
+228,Điểm trạm Trung Liệt,"Số 18 phố Trung Liệt, phường Đống Đa, TP. Hà Nội",21.0103248,105.8218368,full
+229,Trạm Y tế phường Hà Đông,"Số 57 Tô Hiệu, Phường Hà Đông, Thành phố Hà Nội",20.9695427,105.7811795,full
+232,Điểm Trạm Y tế Phúc Xá,"84 Nghĩa Dũng, phường Hồng Hà, TP Hà Nội",21.0504111,105.8434833,full
+233,Điểm y tế Kiến Hưng,"Số 52, Tổ 8, Phường Kiến Hưng, thành phố Hà Nội",20.9618368,105.7982139,street
+234,Điểm Trạm Y tế xã Liên Minh,Số 1- Đường Thọ Xuân - Xã Liên Minh - Tp Hà Nội,21.1254951,105.6448918,full
+235,Điểm y tế Hạ Lôi,"Thôn 2, Mê Linh, Hà Nội",21.1568599,105.7333502,full
+236,Điểm y tế Phù Lưu Tế,"Số 339, Thôn 3, xã Mỹ Đức, TP. Hà Nội",20.6539269,105.6973661,street
+237,Trạm Y tế xã Mỹ Đức,"Số 194, đường Đại Nghĩa, xã Mỹ Đức, TP. Hà Nội.",20.6803211,105.7471697,full
+238,Trạm y tế Phường Ô Chợ Dừa,"Ngõ 307 Phố Giảng Võ, phường Ô Chợ Dừa, TP. Hà Nội",21.0241879,105.8209472,full
+239,Điểm Trạm Y tế xã Phúc Lộc,Thôn Vân Phúc 4 – Xã Phúc Lộc – Thành Phố Hà Nội,21.1500761,105.5812328,full
+240,Trạm Y tế xã Phúc Sơn,Thôn Vĩnh Lạc - xã Phúc Sơn - TP Hà Nội,20.7792306,105.6834842,full
+241,Điểm y tế Phúc Lâm,Thôn Phúc Lâm Hạ - xã Phúc Sơn,20.7837008,105.6855476,full
+243,Điểm y tế Ba Trại,"Thôn 5, xã Suối Hai, Thành phố Hà Nội",21.1243133,105.376273,full
+244,Trạm Y tế xã Suối Hai,"Thôn Yên Thành, xã Suối Hai, Thành phố Hà Nội",21.1249622,105.3911006,full
+245,Trạm y tế xã Thư Lâm,"Thôn Châu phong, xã Thư Lâm, TP Hà Nội",21.1625428,105.8844077,area
+246,Điểm Y tế Văn Miếu- Quốc Tử Giám,"Số 14 Ngõ Thông Phong, Phường Văn Miếu-Quốc Tử Giám, Hà Nội",21.0260311,105.834069,full
+247,Trạm Y tế phường Xuân Phương,"TDP số 3, phường Xuân Phương, Hà Nội",21.0312367,105.7479104,area
+250,Phòng tiêm chủng dịch vụ - Trạm Y tế Yên Lãng,"Thôn Bồng Mạc, Xã Yên Lãng - TP Hà Nội",21.1709071,105.6641008,area
+251,Điểm Y tế La Khê,Số 38- Phan Đình Giót- Phường Hà Đông- Tp Hà Nội,20.9660181,105.7660326,full
+253,Điểm Y tế Láng Thượng,138 phố Chùa Láng - Phường Láng- TP Hà Nội,21.0230722,105.8080488,full
+254,Trạm Y tế phường Tây Mỗ,Số 371 đường Đại Mỗ - P Tây Mỗ - TP Hà Nội,20.9954672,105.7560256,full
+256,Điểm Trạm Y tế Giảng Võ thứ nhất,"Số 148 Ngọc Khánh, Phường Giảng Võ, TP Hà Nội",21.0295052,105.8126691,full
+257,Điểm Trạm Y tế Đông Dư,"Thôn 3 Đông Dư, xã Bát Tràng, TP Hà Nội",21.0009479,105.9141586,full
+258,Trạm Y tế phường Thanh Xuân,"Số 132 phố Quan Nhân, phường Thanh Xuân, TP Hà Nội",21.0018679,105.8101459,full
+259,Điểm trạm Khương Thượng,"167 Khương Thượng, phường Kim Liên, TP Hà Nội",21.0036366,105.8259782,full
+260,Điểm trạm y tế Cổ Nhuế 1,"Số 351A đường Trần Cung, Phường Xuân Đỉnh, Thành phố Hà Nội",21.0657324,105.7956402,area
+261,Công ty cổ phần dược phẩm FPT Long Châu - Địa điểm kinh doanh Trung tâm tiêm chủng Long Châu 228,"Số 56 Nguyễn Trãi, phường Thanh Xuân, thành phố Hà Nội",20.9901161,105.8009973,full
+263,Trạm Y tế xã Phú Nghĩa,"Thôn Nhật Tiến, Xã Phú Nghĩa, Thành phố Hà Nội",20.9182618,105.6394102,area
+264,Trạm Y tế xã Bất Bạt,"Thôn Đa Thê, xã Bất Bạt,TP Hà Nội",21.1790872,105.3050989,full
+266,Bệnh viện đa khoa huyện Mê Linh,Thôn 1 - Xã Yên Lãng - TP Hà Nội,21.1709071,105.6641008,full
+267,Bệnh viện Phụ sản Thiện An,"Bệnh viện Phụ sản Thiện An, số nhà 27, ngõ 603 phố Lạc Long Quân, phường Tây Hồ, TP Hà Nội",21.0497878,105.8067437,ward
+269,Điểm y tế Tây Đằng,"Thôn Đông, xã Quảng Oai, HN",21.1731261,105.466996,full
+270,Trạm Y tế xã Tây Phương,"Thôn Thái Hòa, xã Tây Phương, thành phố Hà Nội",21.0403672,105.6115604,ward
+271,Điểm Y tế Xuân Nộn,"Chợ Kim, xã Thư Lâm, TP Hà Nội",21.1676781,105.8710574,full
+272,Trạm Y tế xã Trung Giã,"Thôn 5, xã Trung Giã, TP Hà Nội",21.3314675,105.8324511,full
+273,Điểm Trạm Y tế xã Vật Lại,Thôn Vật Lại 1- xã Vật Lại- Tp Hà Nội,21.2018486,105.4092543,full
+274,Phòng khám đa khoa Trung tâm - Trạm Y tế phường Việt Hưng,"Lô HH03, khu đô thị Việt Hưng, phường Việt Hưng",21.0625314,105.9118096,full
+275,Điểm Y tế Đại Mạch,"Thôn Mạch Lũng, xã Thiên Lộc, TP Hà Nội",21.1228674,105.7445619,full
+276,Trung tâm tiêm chủng Gióng Thanh Thùy -Công ty cổ phần GIONG Việt Nam,"Số 18 đường Gia Vĩnh, xã Tam Hưng",20.8786211,105.7934311,area
+277,Phòng khám đa khoa Hoa Sen - chi nhánh Hà Nội,"Ô số 1+ô số 2 tầng 4 tòa nhà D2 Giảng Võ, phường Giảng Võ",21.0270926,105.8168301,area
+278,Trung tâm tiêm chủng Gióng Ngọc Lâm -Công ty cổ phần GIONG Việt Nam,Số 8 ngõ 61 phường Bồ Đề,21.0474844,105.8780572,full
+279,Trung tâm tiêm chủng Gióng Sài Đồng -Công ty cổ phần GIONG Việt Nam,Số 3 Hoàng Thế Thiện phường Phúc Lợi,21.0362392,105.9100716,full
+280,Trung tâm tiêm chủng Gióng Long Biên -Công ty cổ phần GIONG Việt Nam,Số 43 Trường Lâm phường Việt Hưng,21.0576823,105.8946284,full
+281,Trung tâm tiêm chủng Gióng Đông Yên -Công ty cổ phần GIONG Việt Nam,Xóm Mới xã Phú Cát,21.0283334,105.854041,full
+284,Trung tâm tiêm chủng Gióng Thanh Oai -Công ty cổ phần GIONG Việt Nam,Thôn My Hạ xã Thanh Oai,20.861756,105.7453761,full
+286,Trung tâm tiêm chủng Gióng Liên Mạc -Công ty cổ phần GIONG Việt Nam,"Đường 308 thôn Xa Mạc - Khu chợ, xã Yên Lãng",21.1709071,105.6641008,area
+291,Trung tâm tiêm chủng vắc xin Thái Bình Dương cơ sở 5 thuộc Công ty TNHH Công nghệ và Dịch vụ Thái Bình Dương,"Số nhà 121 đường Sạt Nỏ thôn Vài, xã Mỹ Đức",20.6539269,105.6973661,area
+292,Công ty TNHH Phòng khám Gia đình Hà Nội,"Số 289I Phố Kim Mã, phường Ngọc Hà",21.0311713,105.8207028,full
+293,Trung Tâm Tiêm Chủng Vacxin Hoàn Mỹ - Công Ty TNHH Vacxin Hà Nội,Thụy Khuê – xã Quốc Oai - Thành phố Hà Nội,21.0235409,105.646211,full
+294,Phòng tiêm chủng vắc xin Tràng An Gia Lâm trực thuộc công ty cổ phần đầu tư và phát triền Ánh Dương Việt Nam.,"01SH05 S2 07 Vinhomes Ocean Park, Xã Gia Lâm, TP Hà Nội.",21.002391,105.9515672,ward
+295,Trung Tâm Tiêm Chủng Vacxin Hoàn Mỹ - Công Ty TNHH Vacxin Hà Nội,Thôn Đình – xã Sơn Đồng - Thành phố Hà Nội,21.046607,105.6961373,full
+296,Trung Tâm Tiêm Chủng Vacxin Hoàn Mỹ - Công Ty TNHH Vacxin Hà Nội,Thôn Đình – xã Sơn Đồng - Thành phố Hà Nội,21.046607,105.6961373,full
+297,Công ty CP Trung tâm bác sĩ gia đình HN,"75 Hồ Mễ Trì, Phường Đại Mỗ , Thành phố Hà Nội",21.0013417,105.7934521,full
+298,Trung tâm tiêm chủng Viecare Thạch Bàn - Công ty CỔ phần Tập đoàn DNG.,36 Đường Thạch Bàn - phường Long Biên - Hà Nội,21.0259891,105.9096319,full
+299,Trung tâm tiêm chủng Viecare Ngọc Thụy - Công ty CỔ phần Tập đoàn DNG.,"20 A Phố Gia Thượng, phường Bồ Đề, Hà Nội",21.0613259,105.8685323,full
+300,Phòng khám đa khoa Nam Hồng,"Khu Cầu Lớn, xã Phúc Thịnh, Thành phố Hà Nội",21.1587267,105.8087258,area
+301,Trung tâm tiêm chủng vacxin Tràng An Linh Đàm trực thuộc Công ty Cổ phần đầu tư và phát triển y dược Tràng An,"Sàn thương mại dịch vụ 04, Tầng 1, Toà nhà A1- Lô đất CT2 Khu đô thị mới Tây Nam hồ Linh Đàm, phường Hoàng Liệt",20.9619101,105.83654,area
+302,Trung tâm tiêm chủng vacxin Tràng An Thanh Hà trực thuộc Công ty Cổ phần đầu tư và phát triển y dược Tràng An,"Căn hộ 02-04, tòa nhà B2.1-HH03F KĐT Thanh Hà, Xã Bình Minh, Thành phố Hà Nội,",20.9038999,105.7575205,ward
+303,Phòng tiêm chủng SAFPO 12 Hà Nội trực thuộc Công ty TNHH AMV Dịch vụ y tế,"Số 47, ngõ 205, ngách 323/83, đường Xuân Đỉnh, phường Xuân Đỉnh, thành phố Hà Nội.",21.0714844,105.7977735,street
+304,Phòng tiêm chủng Potec 58 Dương Nội Địa điểm kinh doanh số 1 - Công ty TNHH AMV Dịch vụ y tế,"Khu biệt thự L.01, lô 13, khu đô thị Dương Nội, phường Dương Nội, TP Hà Nội",20.980519,105.756132,street
+305,Phòng tiêm chủng Potec 61 Sơn Tây (Trực thuộc Địa điểm kinh doanh số 2 - Công ty TNHH AMV Dịch vụ y tế),"Số 17, lô LKV 18A, khu đô thị HUD, phường Sơn Tây, thành phố Hà Nội, Phường Sơn Tây , Thành phố Hà Nội",21.1387697,105.5070268,street
+306,Viện kiểm định Quốc gia vắc xin và Sinh phẩm y tế,"Số 1 Nghiêm Xuân Yêm, Phường Định Công, Thành phố Hà Nội.",20.9720389,105.822711,full
+307,Phòng tiêm chủng Bệnh viện Đa khoa Nông nghiệp cơ sở 1,"Km 13, 5 quốc lộ 1A,Xã Ngọc Hồi , Thành phố Hà Nội",20.9128431,105.8337875,area
+308,Phòng Tiêm chủng và dịch vụ POLYVAC thuộc Trung tâm nghiên cứu sản xuất vắc xin và sinh phẩm y tế,"Số 418 Vĩnh Hưng, phường Vĩnh Hưng, Hà Nội",20.9913458,105.8826931,full
+309,Phòng Tiêm chủng và dịch vụ POLYVAC 135 Lò Đúc thuộc Trung tâm nghiên cứu sản xuất vắc xin và sinh phẩm y tế,"Số 135 Lò Đúc, phường Hai Bà Trưng, Hà Nội",21.01663,105.8559845,full
+310,Địa điểm kinh doanh Công ty CP dịch vụ tiêm chủng Hà Nội - cơ sở số 19- VHN care Sinh Đức,"Số 16 đường 419 tổ dân phố Săn, xã Thạch Thất, HN",21.0664645,105.5619171,ward
+311,Phòng tiêm chủng trực thuộc Chi nhánh CTCP Bệnh viện Hữu nghị quốc tế Hà Nội-Bệnh viện Hữu nghị quốc tế Hà Nội,"Số 68-72 đường Tây Mỗ, tổ dân phố Phượng, phường Tây Mỗ, Hà Nội",21.0032598,105.749522,ward
+312,Trung tâm tiêm chủng chất lượng cao Chương Mỹ - Công ty TNHH Y tế An Huy,"Tổ dân phố Nội An, Phường Chương Mỹ, Thành phố Hà Nội",20.9230945,105.7036533,full
+313,Trung tâm tiêm chủng vắc xin CVC Chương Mỹ- Công ty TNHH Y tế An Huy,"Thôn Hạ Dục, xã Hòa Phú, Thành phố Hà Nội",20.8428696,105.6881738,full
+314,Phòng khám đa khoa Melatec số 2 trực thuộc Công ty TNHH Melatec Việt Nam,"Số 3 đường Khuất Duy Tiến, phường Thanh Xuân, thành phố Hà Nội",21.0018848,105.7952428,full
+315,Phòng Tiêm chủng dịch vụ Trạm Y tế xã Phú Xuyên,"Tiểu khu Thao Chính, xã Phú Xuyên, thành phố Hà Nội",20.7405978,105.9114015,full
+316,Trung tâm vắc xin Tavo Quốc Oai,"Số 264 đường Phố Huyện, xã Quốc Oai, thành phố Hà Nội",21.0082475,105.6472365,ward
+317,Công ty CP Dược phẩm FPT Long Châu - Địa điểm Trung tâm tiêm chủng Long Châu 233,"Số 145-147-149 Lê Lợi, xã Vân Đình, Hà Nội",20.736198,105.7750362,full
+318,Phòng khám Raffles Medical trực thuộc chi nhánh công ty TNHH Sức Khỏe Trọn Đời tại Thành phố Hà Nội,"Số 51 đường Xuân Diệu, phường Tây Hồ, Hà Nội",21.0639841,105.8277707,full
+319,Bệnh viện Hữu Nghị,"Số 1 Trần Khánh Dư, phường Hai Bà Trưng, Hà Nội",21.0154973,105.8617295,full
+320,Điểm Y tế Thông Phong - Trạm Y tế phường văn Miếu- Quốc Tử Giám,"Số 14 ngõ Thông Phong, Phường Văn Miếu - Quốc Tử Giám, Thành phố Hà Nội",21.0260311,105.834069,full
+321,Trạm Y tế xã Thanh Trì,"Thôn Tự Khoát, xã Thanh Trì, Hà Nội",20.9255743,105.8553355,full
+322,Trung tâm tiêm chủng vắc xin Tâm Việt - Công ty TNHH Công nghệ và Dịch vụ Tâm Việt,"Thôn Đừn, xã Quảng Bị, TP Hà Nội",20.8712133,105.6992986,area
+323,Điểm kinh doanh VNVC Sóc Sơn - Công ty Cổ phần vắc xin Việt Nam,"Khu đấu giá, tổ 1, xã Sóc Sơn, HN",21.2453317,105.849765,street
+324,Trung tâm tiêm chủng vắc xin Tavo Xuân Mai,"Số 11 thôn Xuân Hà, xã Xuân Mai, HN",20.8612469,105.6024741,ward
+325,Trung tâm tiêm chủng vắc xin Tavo Phú Xuyên cơ sở 2 - Địa điểm kinh doanh CTCP dịch vụ Tavo,"Chợ Bái, Xã Đại Xuyên, HN",20.6833991,105.9571249,full
+326,Trung tâm tiêm chủng vắc xin Tavo Phú Xuyên cơ sở 1 - Địa điểm kinh doanh CTCP dịch vụ Tavo,"Số 19A thôn Ứng Hòa, xã Đại Xuyên, HN",20.6971907,105.9533171,ward
+327,Bệnh viện Bưu Điện,"Số 49 Trần Điền, phường Phương Liệt, HN",20.990459,105.8313653,full
+328,Khoa Dự phòng và Kiểm soát nhiễm khuẩn - BV Nhi Trung ương cơ sở 2,"Xã Kiều Phú, Hà Nội",20.9733027,105.6021605,full
+329,Trung tâm tiêm chủng vắc xin Tavo Ba Vì - Địa điểm kinh doanh CTCP dịch vụ Tavo,"Số 307 Phố Mới, Vĩnh Phệ, xã Quảng Oai, HN",21.1781628,105.4304611,ward
+330,Bệnh viện Đa khoa Phương Đông - Chi nhánh Công ty TNHH Tổ hợp y tế Phương Đông,"Số 9 phố Viên, phường Đông Ngạc, thành phố Hà Nội",21.0697346,105.7744632,full
+331,Công ty TNHH Bệnh viện Việt Pháp Hà Nội (BV Việt Pháp HN),"Số 1 Phương Mai, phường Kim Liên, Hà Nội",21.0071206,105.840312,full
+332,Trung tâm tiêm chủng vắc xin Tâm An Thạch Thất,"số 106- Đường Hạ Lôi, thôn 3 - xã Hạ Bằng, Hà Nội",21.0160629,105.5711512,area
+333,Địa điểm kinh doanh VNVC Sơn Tây - CTCP vắc xin Việt Nam (Trung tâm tiêm chủng VNVC Sơn Tây),"Số 1 La Thành, phường Sơn Tây, Hà Nội",21.140338,105.509721,full
+334,Trung tâm tiêm chủng vắc xin Phúc Thọ,"Số 278 đường Lạc Trị, xã Phúc Thọ, Hà Nội",21.1052679,105.5423402,full
+335,CTCP dược phẩm FPT Long Châu - Địa điểm kinh doanh Trung tâm tiêm chủng Long Châu 107,"Số 128 tỉnh lộ 419, xã Thạch Thất",21.0977167,105.5667359,full
+336,CTCP dược phẩm FPT Long Châu - Địa điểm kinh doanh Trung tâm tiêm chủng Long Châu 109,"Số 78 Trịnh Đình Cửu, phường Định Công, Hà Nội",20.972921,105.826875,full
+338,Phòng khám đa khoa Hplus International Medical central,"Tầng 7,8 Lotte mall Tây Hồ, 272 Võ Chí Công, phường Tây Hồ, thành phố Hà Nội",21.0764939,105.8123597,street
+339,Bệnh viện Trung ương Quân đội 108,"Số 1 đường Trần Hưng Đạo, phường Hai Bà Trưng",21.0188077,105.8620502,full
+340,Địa điểm kinh doanh VNVC Xa La- CTCP vắc xin Việt Nam (Trung tâm tiêm chủng VNVC Xa La),"LK04, LK05, LK06 Khu nhà ở thấp tầng thuộc dự án trụ sở làm việc (cơ sở 2) và CHCC kết hợp DVTM tại Khu Xa La, phường Hà Đông",20.9732937,105.7787998,area
+341,Công Ty TNHH WOORI BIO Việt Nam - Địa điểm kinh doanh phòng tiêm chủng WOORI BIO,"Tầng 2 Villa D04 khu đô thị Mỹ Đình - Mễ Trì, phường Từ Liêm, HN",21.0216051,105.766512,ward
+342,VNVC Việt Hưng - Công ty cổ phần vắc xin Việt Nam,"Căn hộ C4 lô BT4, ĐTM Việt Hưng, phường Việt Hưng, TP Hà Nội",21.0637621,105.9058988,area
+343,VNVC Đông Anh - Công ty cổ phần vắc xin Việt Nam,"Thôn Đản Mỗ, xã Đông Anh, TP Hà Nội",21.1104815,105.8757685,area
+344,Địa điểm Kinh doanh VNVC Gia Lâm – Công ty cổ phần vắc xin Việt Nam – Chi nhánh Thành phố Hà Nội,"Số 187 đường Ngô Xuân Quảng, xã Gia Lâm, TP Hà Nội",21.0101244,105.935623,full
+345,Địa điểm Kinh doanh VNVC THE WEST Cầu Giấy – Công ty cổ phần vắc xin Việt Nam – Chi nhánh Thành phố Hà Nội,"số 265 đường Cầu Giấy, phường Cầu Giấy, TP Hà Nội",21.0342177,105.7950932,full
+346,VNVC PHỐ NHỔN – Công ty cổ phần vắc xin Việt Nam,"Tầng 2, toà A, toà NTHome, số 109 phố Nhổn, Xuân Phương, TP Hà Nội",21.0545019,105.732216,ward
+347,VNVC CÁT LINH – Công ty cổ phần vắc xin Việt Nam,"Tầng 2, toà nhà Thương Mại Dịch Vụ, số 214 phố Hào Nam, phường Ô Chợ Dừa, TP Hà Nội",21.0230507,105.8257551,ward
+348,Bệnh viện Mặt trời trực thuộc công ty cổ phần phát triển công nghệ y học Việt Nam - Nhật Bản,"Lô ĐMKT 1, khu Ngoại Giao Đoàn, phố Dương Văn An, phường Xuân Đỉnh, TP Hà Nội",21.0553623,105.7935829,ward
+349,"Phòng tiêm chủng cơ sở 1 - Viện Đào tạo Y học dự phòng và Y tế công cộng, Trường Đại học Y Hà Nội","Số 01 Tôn Thất Tùng, phường Kim Liên, TP Hà Nội",21.0039149,105.8313598,full
+350,Địa điểm kinh doanh - Trung tâm tiêm chủng vắc xin dịch vụ VINVAC -Công ty cổ phần vắc xin dịch vụ VINVAC,"Gian hàng thương mại dịch vụ 01SH06, Toà S2.05 Khu đô thị Vinhomes Smart city Tây Mỗ, phường Tây Mỗ, TP Hà Nội",21.0002596,105.7482306,area
+351,Trung tâm tiêm chủng Tokyo Vaccine Center - Công ty TNHH Wakasa Việt Nam,"Lô T235, tầng 2, Trung tâm thương mại AEON MALL Hà Đông, phường Dương Nội, TP Hà Nội",20.9752796,105.7510178,area
+352,Phòng khám đa khoa Thu Cúc- Chi nhánh Công ty Cổ phần Y khoa & Thẩm mỹ Thu Cúc,"Tầng hầm 1 và tầng 1, hoà HH01, Ecolake view, số 32 Đại Từ, phường Định Công, Hà Nội",20.9719968,105.833256,ward
+353,Bệnh viện Đa khoa Quốc tế Thu Cúc – Chi nhánh công ty Cổ phần Y khoa & Thẩm mỹ Thu Cúc,"Số 286,288,290,292,294 Thuỵ Khuê, phường Tây Hồ, Hà Nội",21.0430646,105.8218397,ward
+354,Trung tâm tiêm chủng và tư vấn dinh dưỡng VAAC-Đông Anh trực thuộc Công ty cổ phần Vaccine ANCARE,"Tầng 2 số nhà 27, đường Tây Cao Tốc, thôn Bầu, xã Thiên Lộc, TP Hà Nội",21.1258664,105.760677,area
+355,Khoa sản - Bệnh viện đa khoa Sóc Sơn,"Thôn Miếu Thờ, xã Sóc Sơn, TP Hà Nội",21.2453317,105.849765,area
+356,Phòng tiêm chủng vắc xin trực thuộc công ty Cổ phần Thương mại dịch vụ Giang Nguyên,"Đội 7, xã An Khánh, TP Hà Nội",20.9833286,105.7083908,area
+357,Trung tâm tiêm chủng I-HEALTH Vaccine,"Số 98 Ba La, Tổ 9A, Phú Lương, Hà Nội",20.9385802,105.7674215,area
+358,Trung tâm tiêm chủng SmartCity cơ sở Thạch Thất trực thuộc Công ty cổ phần Y tế Quốc tế Việt Nga,"Số nhà 19, Thôn 4, xã Tây Phương, TP Hà Nội",21.0403672,105.6115604,ward
+359,Trung tâm tiêm chủng vắc xin Nam Từ Liêm - Cơ sở Tam Hiệp,"Số nhà 18, Dốc nhà máy đường Tam Hiệp, xã Hát Môn, TP Hà Nội",21.0888568,105.6200555,area
+360,Trung tâm tiêm chủng vắc xin Nam Từ Liêm,"Số 86-88, Phố Nhổn, phường Tây Tựu, TP Hà Nội",21.0561878,105.7301554,full
+361,Bệnh viện Bưu điện,"Số 49 Trần Điền, phường Phương Liệt, TP Hà Nội",20.990459,105.8313653,full
+362,Hộ kinh doanh trung tâm tiêm chủng Việt Pháp,"số 203 Trần Đăng Ninh, xã Vân Đình, TP Hà Nội",20.736198,105.7750362,area
+363,Bệnh viện đa khoa Mỹ Đức,"số 89, đường Hà Xá, Thọ Sơn, xã Mỹ Đức, TP Hà Nội",20.6797926,105.7533111,ward
+364,TRUNG TÂM TIÊM CHỦNG SOSO MỄ TRÌ THUỘC CÔNG TY TNHH MINH CHÂU NGUYÊN LÂM,"G10101, Gian hàng kinh doanh số 101, tầng 1, toà G1, Khu đô thị Vinhomes Green Bay, phường Đại Mỗ, TP Hà Nội",21.0014774,105.7854993,ward
+365,TRUNG TÂM TIÊM CHỦNG SOSO GIA LÂM THUỘC CÔNG TY TNHH MINH CHÂU NGUYÊN LÂM,"Biệt thự SB 23-289 KĐT Vinhomes Ocean Park, xã Gia Lâm, TP Hà Nội",21.002391,105.9515672,area
+366,Bệnh viện Đa khoa Quốc tế Vinmec Smart City,"Lô đất ký hiệu F2-CCTP3, Khu đô thị mới Tây Mỗ - Đại Mỗ - Vinhomes Park, đường Tây Mỗ, phường Tây Mỗ, TP Hà Nội",21.0029614,105.7501497,ward
+367,Bệnh viện Đại học Y Dược - Trường Đại học Y Dược,"Phố Nguyễn Quý Đức, phường Thanh Xuân, TP Hà Nội",20.992946,105.7975482,full
+368,TRUNG TÂM TIÊM CHỦNG VẮC XIN DỊCH VỤ VIETCARE,"Lô T56-57 khu đấu giá Tứ Hiệp, xã Thanh Trì, TP Hà Nội",20.9395485,105.8613378,area
+369,PHÒNG TIÊM CHỦN VẮC XIN DỊCH VỤ HÀ AN THUỘC CÔNG TY TNHH VẮC XIN DỊCH VỤ HÀ AN,"Ô9, Lô 6, Đền Lừ 1, phường Tương Mai, TP Hà Nội",20.9841903,105.8607666,street
+370,Trung tâm tiêm chủng vắc xin Thái Bình Dương cơ sở 4 trực thuộc Công ty TNHH Công Nghệ và Dịch vụ Thái Bình Dương,"số 216 phố Vác, xã Dân Hoà, TP Hà Nội",20.8105226,105.7945126,area
+371,Bệnh viện đa khoa Thường Tín,"số 115 đường Dương Trực Nguyên, xã Thường Tín, TP Hà Nội",20.8675386,105.8551221,full
+372,Trung tâm tiêm chủng Vihealth Chúc Sơn - Địa điểm kinh doanh công ty TNHH dịch vụ Sức Khỏe Việt Xuân Mai,"Tổ dân phố Ninh Sơn, Phường Chương Mỹ, TP Hà Nội",20.9230945,105.7036533,area
+373,Trung tâm tiêm chủng Vihealth Xuân Mai - Trực thuộc công ty TNHH dịch vụ Sức Khỏe Việt Xuân Mai,"Số 148 Tân Mai, xã Xuân Mai, TP Hà Nội",20.9066777,105.5960303,full
+374,Trung tâm tiêm chủng Vihealth Thạch Thất - Trực thuộc công ty TNHH dịch vụ Sức Khỏe Việt Xuân Mai,"Số 16 Đồng Cam, xã Thạch Thất, TP Hà Nội",21.0664645,105.5619171,area
+375,Trung tâm tiêm chủng Vihealt - Trực thuộc công ty TNHH dịch vụ Sức Khỏe Việt Xuân Mai,"Thôn 7, xã Phú Cát, TP Hà Nội",20.9731482,105.5338146,full
+376,Trung tâm tiêm chủng Vihealth Thường Tín - Trực thuộc công ty TNHH dịch vụ Sức Khỏe Việt Xuân Mai,"Số 128 Trần Phú, xã Thường Tín, TP Hà Nội",20.8700739,105.8446797,area
+377,TRUNG TÂM TIÊM CHỦNG VẮC XIN 103 QUỐC OAI- CHI NHÁNH – PHÒNG KHÁM ĐA KHOA 103 QUỐC OAI – CÔNG TY TNHH THƯƠNG MẠI VÀ XÂY DỰNG HIỀN THƠ.,"274-276 phố huyện,xã Quốc Oai, TP Hà Nội",20.9907547,105.6450461,full
+3781,"ĐỊA ĐIỂM KINH DOANH VNVC LÊ TRỌNG TẤN HÀ ĐÔNG - CÔNG TY CỔ PHẦN VACXIN VIỆT NAM (""Trung tâm tiêm chủng VNVC Lê Trọng Tấn Hà Đông"")","C31 - BTSL2 ô số 09, C31 - BTSL2 ô số 10, Khu đô thị mới hai bên đường Lê Trọng Tấn, Phường Dương Nội, Thành phố Hà Nội, Việt Nam",21.0064671,105.7870381,street
+379,Phòng tiêm chủng Thanh Xuân,"Thanh Nhàn, Nội Bài, Hà Nội",21.2311009,105.7560285,full
+380,Điểm Y tế Tân Xã thuộc Trạm Y tế xã Hạ Bằng,"Thôn Mục Uyên 1, xã Hạ Bằng, TP Hà Nội",21.0062505,105.5532348,area
+381,PHÒNG KHÁM ĐA KHOA CÔNG NGHỆ CAO NURA TRỰC THUỘC CÔNG TY CỔ PHẦN CÔNG NGHỆ Y TẾ NHẬT VIỆT - CHI NHÁNH HN,"Tầng 01, Khối đế tòa nhà Mipec Tower, Số 229 Tây Sơn, Phường Kim Liên, TP Hà Nội",21.0055227,105.8237449,ward
+382,VNVC CỔ NHUẾ - CÔNG TY CỔ PHẦN VACXIN VIỆT NAM,"Lô số 33, khu nhà thấp tầng tt3, khu đô thị Thành phố Giao Lưu, số 232-234 Đường Phạm Văn Đồng, phường Phú Diễn, TP Hà Nội",21.0488407,105.7634084,area
+383,ĐỊA ĐIỂM KINH DOANH VNVC MINH KHAI - CÔNG TY CỔ PHẦN VACXIN VIỆT NAM,"Ô 1+2, tầng 2 Toà nhà Hàn Việt, Số 203 phố Minh Khai, phường Bạch Mai, TP Hà Nội",20.9973034,105.8604384,ward
+384,VNVC NGUYỄN THÁI HỌC - CÔNG TY CỔ PHẦN VACXIN VIỆT NAM,"Số 5 Lê Duẩn, phường Ba Đình, TP Hà Nội",21.0291539,105.8417679,full
+385,Bệnh viện Quốc tế Dolife,"Số 108 đường Nguyễn Hoàng, phường Từ Liêm, TP Hà Nội",21.0216051,105.766512,area
+386,Địa điểm Kinh Doanh Tiêm Chủng Hoàng Gia Chợ Cá – Công Ty Cổ Phần Dịch Vụ Vacxin Việt Đức,"QL21A, Thôn Nam Sơn, xã Xuân Mai, TP Hà Nội",20.8612469,105.6024741,area
+387,Bệnh viện đa khoa Đức Giang,"Số 54 phố Trường Lâm, phường Việt Hưng, TP Hà Nội",21.0614338,105.8983993,full
+388,Trung tâm tiêm chủng vắc xin Thái Bình Dương cơ sở 1 trực thuộc Công ty TNHH Công Nghệ và Dịch Vụ Thái Bình Dương,"Thôn Phúc Lâm, xã Phúc Sơn, TP Hà Nội",20.8093232,105.6931349,full
+389,Khoa Dự phòng và Kiểm soát nhiễm khuẩn - Bệnh viện Nhi Trung ương,"18/879 đường La Thành, phường Láng, TP Hà Nội",21.0281462,105.8070458,full
+390,Bệnh viện Phổi Trung ương,"Số 463 đường Hoàng Hoa Thám, phường Ngọc Hà, TP Hà Nội",21.0422586,105.8133007,full
+391,Phòng tiêm chủng dịch vụ - Trạm Y tế xã Phú Xuyên,"Tiểu khu Thao Chính, xã Phú Xuyên, TP Hà Nội",20.7405978,105.9114015,full
+392,“Trung tâm tiêm chủng vaccine FiveVac 1” trực thuộc “Công ty cổ phần Vắc xin Trung ương 5”,"Đội 5, thôn Ngọc Hồi, xã Ngọc Hồi, TP Hà Nội",20.9229985,105.8516162,ward
+393,Điểm Y tế Bối Khê - Trạm Y tế xã Tam Hưng,"Thôn Lê Dương, xã Tam Hưng, TP Hà Nội",20.8786211,105.7934311,area
+394,Điểm trạm Song Phương,"Thôn 3, đường Nguyễn Viết Thứ, xã Sơn Đồng, TP Hà Nội",21.032097,105.7000693,full
+395,Điểm Y tế Làng Gióng,"Thôn Phù Đồng 2, xã Phù Đổng, TP Hà Nội",21.0607687,105.9518839,full
+396,HỘ KINH DOANH PHÒNG TIÊM CHỦNG CHẤT LƯỢNG CAO THẠCH THẤT,"Số 69 - Đường 84, xã Thạch Thất, TP Hà Nội",21.0664645,105.5619171,area
+397,Phòng khám Đa khoa Quốc tế Vinmec Times City,"Số 458 Minh Khai, phường Vĩnh Tuy, thành phố Hà Nội",20.9959723,105.8667531,full
+398,Bệnh viện Đa khoa Quốc tế Vinmec Times City,"Số 458 Minh Khai, phường Vĩnh Tuy, thành phố Hà Nội",20.9959723,105.8667531,full
+399,VNVC TRƯỜNG CHINH - CÔNG TY CỔ PHẦN VACXIN VIỆT NAM (“Trung tâm tiêm chủng VNVC Trường Chinh”),"Số 180 đường Trường Chinh, phường Kim Liên, TP Hà Nội",21.0003585,105.8320944,full
+400,VNVC THẠCH THẤT - CÔNG TY CỔ PHẦN VACXIN VIỆT NAM (“Trung tâm tiêm chủng VNVC Thạch Thất”),"Số nhà 44, đường 420, thôn 84, xã Thạch Thất, TP Hà Nội",21.0664645,105.5619171,area
+401,VNVC NGHI TÀM - CÔNG TY CỔ PHẦN VACXIN VIỆT NAM (“Trung tâm tiêm chủng VNVC NGHI TÀM”),"Số 175 đường Nghi Tàm, phường Tây Hồ, TP Hà Nội",21.0509174,105.8398568,full
+402,VNVC MỸ ĐÌNH 2 - CÔNG TY CỔ PHẦN VACXIN VIỆT NAM,"Tầng số 2, tháp R1 Toà nhà Florence, số 28 đường Trần Hữu Dục, phường Từ Liêm, TP Hà Nội",21.0300207,105.7615313,ward
+403,ĐỊA ĐIỂM KINH DOANH VNVC LÊ VĂN THIÊM - CÔNG TY CỔ PHẦN VACXIN VIỆT NAM (“Trung tâm tiêm chủng VNVC Lê Văn Thiêm”),"Tòa Stellar Garden số 35 Lê Văn Thiêm, phường Thanh Xuân, TP Hà Nội",20.9983575,105.8042396,area
+404,ĐỊA ĐIỂM KINH DOANH VNVC ỨNG HOÀ - CÔNG TY CỔ PHẦN VACXIN VIỆT NAM (“Trung tâm tiêm chủng VNVC Ứng Hoà”),"Số 61 thôn Thanh Ấm, xã Vân Đình, TP Hà Nội",20.736198,105.7750362,area
+405,ĐỊA ĐIỂM KINH DOANH VNVC DƯƠNG NỘI - CÔNG TY CỔ PHẦN VACXIN VIỆT NAM (“Trung tâm tiêm chủng VNVC Dương Nội”),"Tầng 1 – Toà nhà CT4 The Pride – KĐT mới An Hưng, phường Hà Đông, TP Hà Nội",20.9732937,105.7787998,area
+406,VNVC NGUYỄN TRÃI - CÔNG TY CỔ PHẦN VACXIN VIỆT NAM (“Trung tâm tiêm chủng VNVC Nguyễn Trãi”),"Gian hàng số 101B, Tầng 1, Toà nhà N01B - Trung tâm thương mại, dịch vụ, Nhà ở Golden – Land Building, số 275 Nguyễn Trãi, phường Khương Đình, TP Hà Nội",21.0017157,105.8187302,ward
+407,ĐỊA ĐIỂM KINH DOANH VNVC THƯỜNG TÍN - CÔNG TY CỔ PHẦN VACXIN VIỆT NAM (“Trung tâm tiêm chủng VNVC Thường Tín”),"Số 112 Đường Trần Lư, xã Thường Tín, TP Hà Nội",20.8742867,105.8632012,full
+408,VNVC LẠC LONG QUÂN 2 - CÔNG TY CỔ PHẦN VACXIN VIỆT NAM,"tầng 3 toà nhà thương mại và dịch vụ văn phòng, số 89 đường Lạc Long Quân, phường Tây Hồ, TP Hà Nội",21.0627805,105.8184637,area
+409,VNVC HÀ ĐÔNG - CÔNG TY CỔ PHẦN VACXIN VIỆT NAM (“Trung tâm tiêm chủng VNVC Hà Đông”),"Tầng 3, toà nhà Newskyline, Lô CC2, KĐT mới Văn Quán, Yên Phúc, Phường Hà Đông, TP Hà Nội",20.9707472,105.7888318,ward
+410,ĐỊA ĐIỂM KINH DOANH VNVC ICON4 CẦU GIẤY - CÔNG TY CỔ PHẦN VACXIN VIỆT NAM (“Trung tâm tiêm chủng VNVC ICON4 Cầu Giấy”),"Tầng 1, tầng 2, tầng 3, Toà nhà ICON4, 243 Đê La Thành, phường Láng, TP Hà Nội",21.0261813,105.808265,ward
+411,VNVC PHẠM VĂN ĐỒNG - CÔNG TY CỔ PHẦN VACXIN VIỆT NAM,"Số 134 Phạm Văn Đồng, phường Đông Ngạc, TP Hà Nội",21.0653598,105.7844628,full
+412,VNVC TAM TRINH - CÔNG TY CỔ PHẦN VACXIN VIỆT NAM (“Trung tâm tiêm chủng VNVC Tam Trinh”),"Số 156 đường Tam Trinh, phường Hoàng Mai, TP Hà Nội",20.9814483,105.8642535,full
+413,VNVC THANH TRÌ - CÔNG TY CỔ PHẦN VACXIN VIỆT NAM (“Trung tâm tiêm chủng VNVC Thanh Trì”),"Ô đất số 5 BT4 ĐTM Pháp Vân - Tứ Hiệp, số 6A phố Trần Thủ Độ, phường Yên Sở, TP Hà Nội",20.9638518,105.8658241,area
+414,VNVC VĂN PHÚ - CÔNG TY CỔ PHẦN VACXIN VIỆT NAM,"DV32,33,34,35, Tầng 1, Chung cư kết hợp dịch vụ H-CT1 (tên thương mại: La Casta Tower), Khu đô thị mới Văn Phú, phường Kiến Hưng, TP Hà Nội",20.9509503,105.7853025,ward
+415,VNVC TRUNG KÍNH - CÔNG TY CỔ PHẦN VACXIN VIỆT NAM,"Tầng 2, toà nhà Chelsea Park, số 116 Trung Kính, phường Yên Hoà, TP Hà Nội",21.0227059,105.7912933,ward
+416,VNVC LINH ĐÀM - CÔNG TY CỔ PHẦN VACXIN VIỆT NAM,"Số 8, dãy B, lô TT3, KĐT mới Tây Nam hồ Linh Đàm, phường Hoàng Liệt, TP Hà Nội",20.9619101,105.83654,area
+417,VNVC ĐAN PHƯỢNG- CÔNG TY CỔ PHẦN VACXIN VIỆT NAM,"Tầng 3, TTTM Tuấn Quỳnh, phố Thuỵ Ứng, xã Đan Phượng, TP Hà Nội",21.0841556,105.6650975,ward
+418,VNVC PHÚC THỌ - CÔNG TY CỔ PHẦN VACXIN VIỆT NAM,"Số 124 Đường Lạc Trị, xã Phúc Thọ, TP Hà Nội",21.1095906,105.5343131,full
+419,Trung tâm tiêm chủng vắc xin Thái Bình Dương cơ sở 2 trực thuộc Công ty TNHH Công Nghệ và Dịch Vụ Thái Bình Dương,"Thôn Đừn, xã Quảng Bị, TP Hà Nội",20.8712133,105.6992986,area
+420,Phòng Tiêm chủng – Phòng khám Đa khoa Quốc tế Thu Cúc,"216 Trần Duy Hưng, phường Yên Hoà, TP Hà Nội",21.0085289,105.7961916,full
+421,Khoa Sản - Bệnh viện Phụ sản An Thịnh,"Số 496 Bạch Mai, phường Bạch Mai, TP Hà Nội",21.0058967,105.8495678,full
+422,TRUNG TÂM TIÊM CHỦNG VÀ TƯ VẤN DINH DƯỠNG HÀ NỘI – LONG BIÊN,"số 27 TT02, phường Việt Hưng, TP Hà Nội",21.060813,105.8923702,full
+423,TRUNG TÂM TIÊM CHỦNG VÀ TƯ VẤN DINH DƯỠNG HÀ NỘI,"Số 24 X2 Đông Trù, xã Đông Anh, TP Hà Nội",21.1104815,105.8757685,area
+424,Trung tâm tiêm chủng và tư vấn dinh dưỡng Đông Anh – Công ty Cổ phần đầu tư và Phát triển Chăm sóc sức khoẻ cộng đồng,"Số nhà 30, tổ 4, khối 6, xã Đông Anh, TP Hà Nội",21.1104815,105.8757685,area
+425,Địa điểm Kinh doanh Tiêm chủng Hoàng Gia Chợ Cá – Công ty Cổ phần dịch vụ Vacxin Việt Đức,"QL21A, Thôn Nam Sơn, xã Xuân Mai, TP Hà Nội",20.8612469,105.6024741,area
+426,Địa điểm Kinh doanh Tiêm chủng Hoàng Gia Đan Phượng – Công ty Cổ phần dịch vụ Vacxin Việt Đức,"Số 9, khu Đìa Rừng, xã Đan Phượng, TP Hà Nội",21.0966474,105.6727591,area
+427,Công ty Cổ phần dịch vụ Vacxin Việt Đức,"Số 5, tổ 5, thôn Đồng Vai, xã Xuân Mai, TP Hà Nội",20.8612469,105.6024741,area
+428,Địa điểm Kinh doanh Tiêm chủng Hoàng Gia Phương Đình – Công ty Cổ phần dịch vụ Vacxin Việt Đức,"Số 41, thôn Địch Trung, xã Liên Minh, TP Hà Nội",21.117534,105.6643985,ward
+429,Địa điểm Kinh doanh Tiêm chủng Hoàng Gia Quảng Bị– Công ty Cổ phần dịch vụ Vacxin Việt Đức,"Số 75, Thôn Đạo Ngạn, xã Quảng Bị, TP Hà Nội",20.8698765,105.7012145,ward
+430,Địa điểm Kinh doanh – Phòng Tiêm chủng Hoàng Gia Trường Yên – Công ty Cổ phần dịch vụ Vacxin Việt Đức,"Đồi 1, xã Phú Nghĩa, TP Hà Nội",20.9182618,105.6394102,area
+431,Trung tâm Tiêm chủng và tư vấn Dinh dưỡng The Sun Care Tân Tây Đô thuộc Công ty Cổ phần dinh dưỡng và sức khoẻ The Sun Hà Nội,"Kiot LK A11+A12 toà nhà CT2A Khu đô thị Tân Tây Đô, xã Ô Diên, TP Hà Nội",21.1057078,105.7102051,area
+432,Bệnh viện Than - Khoáng sản,"Ngõ 1 Phan Đình Giót, phường Phương Liệt, TP Hà Nội",20.98903,105.8394343,full
+433,“Trung tâm tiêm chủng vaccine FiveVac” trực thuộc “Công ty cổ phần Vắc xin Trung ương 5”,"số 38 - TTA2 KĐT Thành phố Giao Lưu, phường Đông Ngạc, TP Hà Nội",21.07612,105.7789506,area
+435,Phòng tiêm chủng Vắc xin dịch vụ Tràng An – Hà Nội cơ sở II,"số 55, đường An Khang, KĐT Long Việt Riverside, thôn Gia Tân, xã Quang Minh, TP Hà Nội",21.1988786,105.7528702,area
+436,Trung tâm tiêm chủng Subin,"Thôn Lập Trí, xã Kim Anh, Hà Nội",21.2954733,105.7737938,area
+437,Trung tâm tiêm chủng Tràng An - Đại Thịnh,"Thôn Đại Bái, xã Quang Minh, TP Hà Nội",21.1988786,105.7528702,area
+439,Trung tâm Kiểm soát Bệnh tật thành phố Hà Nội,"Số 70 Nguyễn Chí Thanh, phường Láng, TP Hà Nội",21.0189043,105.8063973,full
+440,Bệnh viện đa khoa 16A Hà Đông,"Lô 150 phố Nguyễn Sơn Hà, phường Hà Đông, Hà Nội",20.9732937,105.7787998,area
+441,Phòng tiêm chủng dịch vụ - Bệnh viện E,"Tầng 3 nhà E - Bệnh viện E – 89 đường Trần Cung, phường Nghĩa Đô, TP Hà Nội",21.0432977,105.7943681,area
+442,Phòng tiêm chủng khoa Phụ sản - Bệnh viện E,"Tầng 2 nhà B - Bệnh viện E - 89 đường Trần Cung, phường Nghĩa Đô, TP Hà Nội",21.0432977,105.7943681,area
+443,"Trung tâm dịch vụ VABIOTECH- CARE 1, trực thuộc Công ty TNHH MTV Văcxin và Sinh phẩm số 1","CH102 Tầng 1 - nhà A5, Làng Quốc tế Thăng Long, phường Nghĩa Đô, TP Hà Nội",21.0391512,105.7934092,ward
+444,"Trung tâm dịch vụ VABIOTECH- CARE 2, trực thuộc Công ty TNHH MTV Văcxin và Sinh phẩm số 1","Tầng 1, Lô B12/CC3 Khu đô thị Nam Trung Yên, phường Yên Hoà, TP Hà Nội",21.0142565,105.7956255,area
+445,Bệnh viện đa khoa Mê Linh,"Thôn 1. xã Yên Lãng, TP Hà Nội",21.1709071,105.6641008,full
+447,Bệnh viện Đa khoa Hồng Ngọc Phúc Trường Minh,"Số 8 đường Châu Văn Liêm, phường Từ Liêm, TP Hà Nội",21.0096363,105.7692974,full
+448,Bệnh viện đa khoa Đan Phượng - Khoa Phụ sản,"Số 2 đường Tân Hội, xã Đan Phượng, TP Hà Nội",21.0903497,105.6847287,full
+450,Điểm Trạm Y tế xã Hưng Đạo,Thôn 5 – Xã Hưng Đạo - Thành Phố Hà Nội,20.9725764,105.6757513,full
+453,Điểm Y tế Canh Nậu,"Thôn 4, xã Tây Phương, TP Hà Nội",21.0403672,105.6115604,full
+454,Điểm Y tế Phùng Xá,"Thôn Vĩnh Lộc 1, xã Tây Phương, TP Hà Nội",21.0403672,105.6115604,area
+457,ĐỊA ĐIỂM KINH DOANH VNVC TÂY MỖ - CÔNG TY CỔ PHẦN VACXIN VIỆT NAM,"Nhà JA11-02 Khu đô thị Thiên Đường Bảo Sơn, xã An Khánh, TP Hà Nội",20.9833286,105.7083908,area
+458,Bệnh viện Thanh Nhàn,"42 Thanh Nhàn, phường Bạch Mai, TP Hà Nội",21.0038795,105.8593246,full
+45926,"ĐỊA ĐIỂM KINH DOANH VNVC VẠN PHÚC - CÔNG TY CỔ PHẦN VACXIN VIỆT NAM (""TRUNG TÂM TIÊM CHỦNG VNVC VẠN PHÚC"")","B-TT04-09, B-TT04-11, B-TT04-11A Khu nhà ở Ngân Hà Vạn Phúc, Phường Hà Đông, TP Hà Nội",20.9732937,105.7787998,area
+461,Trung tâm tiêm chủng Gióng Liên Mạc - Công ty cổ phần GIONG Việt Nam,"Đường 308 Thôn Xa Mạc - Khu Chợ, xã Yên Lãng, TP Hà Nội",21.1709071,105.6641008,area
+462,Trung tâm tiêm chủng cộng đồng Vacxinco Ba Vì thuộc Công ty Cổ phần thương mại và dịch vụ y tế sức khoẻ cộng đồng Vacxinco,"Số nhà 46, thôn Việt Hoà, xã Yên Bài, TP Hà Nội",21.0820843,105.4296005,ward
+463,Trung tâm tiêm chủng Hoà Lạc thuộc Công ty Cổ phần thương mại và dịch vụ y tế Hoà Lạc,"Thôn 4, xã Hoà Lạc, Hà Nội",20.9912187,105.5190322,full
+464,Trung tâm tiêm chủng cộng đồng Vacxinco Tản Lĩnh thuộc CTCP thương mại và dịch vụ y tế sức khoẻ cộng đồng Vacxinco,"Thôn Yên Thành, xã Suối Hai, TP Hà Nội",21.1249622,105.3911006,full
+465,Trung tâm tiêm chủng vắc xin Tràng An trực thuộc Công ty Cổ phần đầu tư và phát triển y dược Tràng An,"Sàn thương mại dịch vụ 04, Tầng 1, Toà nhà A1 - Lô đất CT2 Khu đô thị mới Tây Nam hồ Linh Đàm, phường Hoàng Liệt, TP Hà Nội",20.9619101,105.83654,area
+466,Trung tâm tiêm chủng vắc xin Tràng An trực thuộc Công ty Cổ phần đầu tư và phát triển y dược Tràng An,"Căn hộ 02-04, toà nhà B2.1-HH03F KĐT Thanh Hà, xã Bình Minh, TP Hà Nội",20.9038999,105.7575205,area
+467,Trạm y tế xã Thư Lâm,"Thôn Châu phong, xã Thư Lâm, TP Hà Nội",21.1625428,105.8844077,area
+468,Điểm Y tế Thị trấn,"Tổ 7, xã Thư Lâm, TP Hà Nội",21.1625428,105.8844077,full
+469,Điểm Y tế Xuân Nộn,"Chợ Kim, xã Thư Lâm, TP Hà Nội",21.1676781,105.8710574,full
+470,Điểm Y tế Thụy Lâm,"Thôn Mạnh Tân, xã Thư Lâm, TP Hà Nội",21.1732922,105.8988791,full
+471,Điểm Y tế Vân Hà,"Thôn Cổ Châu,, xã Thư Lâm, TP Hà Nội",21.1625428,105.8844077,area
+472,Phòng khám đa khoa Miền Đông,"Thôn Hà Lỗ, xã Thư Lâm, TP Hà Nội",21.1922953,105.9273126,full
+473,Trạm Y tế Yên Xuân,"Thôn 4 Tiến Xuân, xã Yên Xuân, TP Hà Nội",20.9739465,105.4788546,area
+474,Điểm Y tế Đông Xuân,"Thôn Lập Thành, xã Yên Xuân, TP Hà Nội",20.9739465,105.4788546,area
+475,Điểm Y tế Yên Bình,"Thôn 3 Yên Bình, xã Yên Xuân, TP Hà Nội",20.9739465,105.4788546,area
+476,Điểm Y tế Yên Trung,"Thôn Đầm Bối, xã Yên Xuân, TP Hà Nội",20.9739465,105.4788546,area
+477,Điểm Y tế Tam Hiệp trực thuộc Trạm Y tế xã Đại Thanh,"Thôn Huỳnh Cung, xã Đại Thanh, TP Hà Nội",20.9551002,105.8233968,full
+478,Trạm Y tế phường Từ Liêm,"Ngõ 8 Huy Du, đường Nguyễn Cơ Thạch, phường Từ Liêm, thành phố Hà Nội",21.0216051,105.766512,ward
+479,Điểm Y tế Mỹ Đình 1,"Ngõ 180 Đình Thôn, phường Từ Liêm, thành phố Hà Nội",21.0216051,105.766512,ward
+480,Điểm Y tế Mễ Trì,"Số 2 phố Đồng Me, phường Từ Liêm, thành phố Hà Nội",21.0118761,105.7765432,full
+481,Điểm Y tế Phú Đô,"Số 4 Châu Văn Liêm, phường Từ Liêm, thành phố Hà Nội",21.0073555,105.7680714,full
+482,Điểm Y tế Bát Khối,"Số 24 ngõ 211 đường Bát Khối, Long Biên, TP Hà Nội",21.0248365,105.8902721,full
+483,Điểm Y tế Thạch Bàn - Trạm Y tế phường Long Biên,"Phố Đồng Dinh, Long Biên, TP Hà Nội",21.0227777,105.9137417,full
+484,Bệnh viện đa khoa Chương Mỹ,"120 TDP Hòa Sơn, Chương Mỹ - TP Hà Nội",20.9230945,105.7036533,area
+485,Trung tâm tiêm chủng Gióng Mê Linh - Công ty cổ phần GIONG Việt Nam,"Khu 1, Thôn Văn Lôi, xã Tiến Thắng, Hà Nội",21.2012852,105.6995212,ward
+486,Trung tâm tiêm chủng Gióng Quốc Oai - Công ty cổ phần GIONG Việt Nam,"Thôn 8, xã Hưng Đạo, TP Hà Nội",20.9697279,105.6578173,area
+487,Bệnh viện ĐK Quốc tế Bắc Hà,"Số 137 Nguyễn Văn Cừ, phường Bồ Đề, Hà Nội",21.0428346,105.870679,full
+489,Trung tâm Tiêm chủng vắc xin Hà Thành - BVĐK Tư nhân Hà Thành,"Số 61 Vũ Thạnh, phường Ô Chợ Dừa, Hà Nội",21.0265546,105.8266237,full
+490,Phòng khám đa khoa 2 - Công ty TNHH Bệnh viện Hồng Ngọc,"Tầng 1 HPC Landmark 105, Khu ĐTM Văn Khê, phường Hà Đông, TP Hà Nội",20.9732937,105.7787998,area
+492,Bệnh viện đa khoa Hồng Ngọc - Công ty TNHH Bệnh viện Hồng Ngọc,"Số 55 Yên Ninh, phường Ba Đình, TP Hà Nội",21.0424737,105.8442619,full
+493,Phòng khám đa khoa - Chi nhánh công ty TNHH Bệnh viện Hồng Ngọc,"số 7 và số 9 đường Nguyễn Văn Linh, phường Việt Hưng, TP Hà Nội",21.0637621,105.9058988,area
+49486,Phòng khám đa khoa Hồng Ngọc Tây Hồ - Chi nhánh công ty TNHH Bệnh viện Hồng Ngọc,"tầng 1&2 Toà nhà NoVo Chung cư Kosmo, 161 Xuân La, phường Xuân Đỉnh, TP Hà Nội",21.067887,105.8017811,ward
+496,Hộ kinh doanh dịch vụ tiêm chủng Sunnycare - Quốc oai,"Thửa 39 lô DV2, Khu đất dịch vụ CEO, xã Quốc Oai, TP Hà Nội",21.0082475,105.6472365,area
+498,Phòng khám nhi đồng 315 trực thuộc Công ty cổ phần y tế Chấn Văn,"Biệt thự số 11 phố Điện Biên Phủ, phường Ba Đình, TP Hà Nội",21.0395325,105.836423,area
+499,Trung tâm tiêm chủng Gióng Liên Mạc - Công ty cổ phần GIONG Việt Nam,"Đường 308, thôn Xa Mạc, xã Yên Lãng, TP Hà Nội",21.1709071,105.6641008,area
+500,Trung tâm tiêm chủng Gióng Chi Đông - Công ty cổ phần GIONG Việt Nam,"Ki ốt số 01, Lô đất 49G, Khu Công nghiệp Quang Minh, xã Quang Minh, thành phố Hà Nội",21.1925737,105.7655408,street
+501,Bệnh viện 19-8 Bộ Công an,"Số 9 Trần Bình, phường Từ Liêm, thành phố Hà Nội",21.0332551,105.7777997,full
+502,Phòng tiêm chủng dịch vụ Phú Xuyên,"Ngải Khê, xã Chuyên Mỹ, TP Hà Nội",20.7154958,105.8812018,area
+503,Phòng khám Đa khoa Thu Cúc -Chi nhánh Công ty Cổ phần Y khoaThu Cúc,"Tầng hầm 1 và tầng 1, toà HH01 Ecolakeview, Số 32 Đại Từ, phường Định công, TP Hà Nội",20.9719968,105.833256,ward
+504,Trạm Y tế xã Thiên Lộc,"Hậu Dưỡng, Thiên Lộc, Hà Nội",21.1269175,105.7705465,full
+505,Phòng khám Đa khoa I - Medicaretrực thuộc Công tyTNHH International Medicare,"Gian hàng D1-35,tầng 1, TTTM TheGarden, KĐT TheManor, đường MễTrì, phường Từ Liêm, TP Hà Nội",21.0216051,105.766512,area
+506,Phòng khám Đa khoa Quốc tếThu Cúc - chi nhánh Công ty Cổ phần Y khoa Thu Cúc,"216 Trần DuyHưng, phường Yên Hoà, TP Hà Nội",21.0142565,105.7956255,area
+507,Bệnh viện Bắc Thăng Long,"Tổ 18, xã Thư lâm, TP Hà Nội",21.1755559,105.8541323,full
+508,Bệnh viện ĐKQT Thu Cúc,"Số 286, 288, 290, 292, 294 Thuỵ Khuê, phường Tây Hồ, TP Hà Nội",21.0430646,105.8218397,ward
+510,Điểm Y tế Hát Môn,Thôn Hát Môn 6 – xã Hát Môn – TP Hà Nội,21.1204973,105.6226735,full
+512,Trung tâm tiêm chủng vắc xin Thường Tín cơ sở 1 Địa điểm kinh doanh Công ty cổ phần dịch vụ Y Viên,"Số 41, phố Nguyễn Phi Khanh, xã Thường Tín, TP Hà Nội",20.8712944,105.8614775,full
+513,Trung tâm tiêm chủng Y Viên 4,"Kiot 13,14 đường QL23, chợ Vân Trì, xã Phúc Thịnh, TP Hà Nội",21.1587267,105.8087258,area
+514,Phòng tiêm chủng vắc xin Việt Đức – Yên Viên trực thuộc Công ty Cổ phần vắc - xin Bắc Ninh,"Số 660 Hà Huy Tập, xã Phù Đổng, TP Hà nỘI",21.0834951,105.917853,full
+515,CÔNG TY CỔPHẦN DƯỢCPHẨM FPTLONG CHÂU - ĐỊA ĐIỂM KINH DOANH TRUNG TÂM TIÊM CHỦNG LONG CHÂU 254,"Số 182 Cầu Giấy, phường Nghĩa Đô, thành phố Hà Nội",21.03032,105.801387,full
+516,Trung tâm tiêm chủng Subin,"Thôn Lập Trí, xã Minh Trí, huyện Sóc Sơn",21.2571888,105.8534737,area
+518,Địa điểm kinhdoanh Công ty Cổphần dịch vụ tiêmchủng Hà Nội - Cơsở số 168 - VHN Care Ba Vì.,"Số nhà 168 thôn7, xã Suối Hai, thành phố Hà Nội",21.1243133,105.376273,ward
+519,Công ty TNHH WOORI BIO Việt Nam,"Tầng 2, Villa D04 KĐT Mễ Trì-Mỹ Đình, Từ Liêm, Hà Nội",21.0216051,105.766512,area
+520,PHÒNG KHÁM TƯ VẤN VÀ ĐIỀU TRỊ DỰ PHÒNG TRỰC THUỘC CÔNG TY CỔ PHẦN DƯỢC PHẨM TRUNG ƯƠNG I - PHARBACO,"Số 160 phố Tôn Đức Thắng, phường Ô Chợ Dừa",21.0252368,105.8328034,full
+521,"PHÒNG TIÊM CHỦNG - PHÒNG KHÁM ĐA KHOA MEDLATEC SỐ 1 - TÂY HỒ, HÀ NỘI TRỰC THUỘC CÔNG TY TNHH MEDLATEC VIỆT NAM","Số 97, đường Trích Sài, phường Tây Hồ, TP Hà Nội",21.0533246,105.8089655,full
+522,Bệnh viện Giao thông Vận tải,"Số 169 phố Huỳnh Thúc Kháng, phường Láng, TP Hà Nội",21.0261633,105.802578,full
+523,Bệnh viện Quân y 103,"Số 261 đường Phùng Hưng, phường Hà Đông, TP Hà Nội",20.964965,105.7933396,full
+524,Bệnh viện đa khoa Bảo Sơn 2,"Số 52 Nguyễn Chí Thanh, phường Láng, TP Hà Nội",21.0242115,105.8103028,full
+525,Điểm Y tế Đan Phượng 1,"Thôn Đông Khê, xã Đan Phượng, TP Hà Nội",21.0966474,105.6727591,area
+526,Phòng tư vấn và tiêm chủng vắc xin dịch vụ Bảo An,"Số nhà 80, khu chợ Nam Cương, xã Nội Bài, TP Hà Nội",21.2359298,105.7734218,area
+527,Trung tâm tiêm chủng vắc xin Nam Từ Liêm - Cơ sở Tam Hiệp,"Số nhà 18, Dốc nhà máy đường Tam Hiệp, xã Hát Môn, TP Hà Nội",21.0888568,105.6200555,area
+528,Trung tâm tiêm chủng vắc xin Nam Từ Liêm,"Số 86-88 phố Nhổn, phường Tây Tựu, TP Hà Nội",21.0561878,105.7301554,full
+529,TRUNG TÂM TIÊM CHỦNG SUBIN,"Thôn Lập Trí, xã Kim Anh, TP Hà Nội",21.2954733,105.7737938,area
+530,Công Ty Cổ PhầnDược Phẩm FPT LongChâu- Địa Điểm KinhDoanh Trung Tâm Tiêm Chủng Long Châu 259.,"Số 254 Tây Sơn,Xã Đan Phượng, TP. Hà Nội",21.0831431,105.671271,full
+531,VNVC TAMTRINH - CÔNGTY CỔ PHẦNVACXIN VIỆTNAM (TRUNG TÂM TIÊM CHỦNG VNVC TAM TRINH).,"Số 156 đường Tam Trinh, phường Hoàng Mai, thành phố Hà Nội",20.9778005,105.8653637,full
+532,BỆNH VIỆN ĐA KHOA MEDLATEC THUỘC CÔNGTY TNHH MEDLATEC VIỆT NAM,"Số 42-44phố Nghĩa Dũng, phường Hồng Hà, tp Hà Nội",21.0485646,105.8524216,ward
+534,Trạm Y tế phường Nghĩa Đô,"Số 22 phố Phạm Tuấn Tài, phường Nghĩa Đô, TP Hà Nội",21.0431312,105.7864636,full
+535,Công ty TNHH Y tế - Phòng khám đa khoa Dân An,"Đội 11, thôn 2, Xã Yên Lãng, TP Hà Nội",21.1709071,105.6641008,ward
+536,Địa điểm kinh doanh - Phòng tiêm chủng vắc xin dịch vụ Sunnycare - Công ty TNHH vắc xin dịch vụ Hà An.,"Thửa 39 lô DV2, khu đất dịch vụ CEO, xã Quốc Oai, TP Hà Nội",21.0082475,105.6472365,area
+537,Công ty TNHH Y tế - Phòng khám đa khoa Dân An,"Đội 11, thôn 2, Xã Yên Lãng, TP Hà Nội",21.1709071,105.6641008,ward
+539,Bệnh viện Nội tiết Trung ương,"Đưỡng Nguyễn Bồ, phường Yên Sở, Hà Nội",20.9522396,105.8488987,full

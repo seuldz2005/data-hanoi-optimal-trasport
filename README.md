@@ -4,32 +4,19 @@ A small, reusable data package for allocating children to vaccination facilities
 
 ## Included data
 
-- **Case 1:** 584 communes, estimated children under 5, 1,804 candidate sites (320 health facilities + 1,484 education sites), and a 584 × 1,804 distance matrix.
-- **Case 2:** a population raster for ages 5–14, 10,000 sample points, and 1,484 education sites.
-- **Interactive maps:** [docs/index.html](docs/index.html) (straight-line distance) and [docs/index_compare.html](docs/index_compare.html) (road comparison unavailable until OSRM is rebuilt).
+All files are in `data/`. Boundaries are unofficial (see `docs/index.html` footer); facility capacities and child counts are not yet included.
 
-> Population values are estimates. Facility capacities are unavailable. The demo uses synthetic equal capacities and is not an official result.
+| File | Content |
+|---|---|
+| `data/boundaries/hanoi_126_communes.geojson` | 126 commune-level units (51 wards, 75 communes) of Hanoi, boundaries from 1 July 2025. Source: [thanglequoc/vietnamese-provinces-database](https://github.com/thanglequoc/vietnamese-provinces-database) (MIT, commit `8b78ba5`, `json/geojson/01_ha_noi`). Coordinates rounded to 4 decimals. |
+| `data/appendix/communes_126.csv` | Code, name, type and area of the 126 units. |
+| `data/appendix/vaccination_sites.csv` | 477 vaccination facilities (Hanoi open data, list eligible for vaccination 2025), geocoded with Google Maps. `do_chinh_xac` = geocode precision (full 228, street 17, area 133, ward 99). |
+| `data/appendix/vaccination_missing_coordinates.csv` | 53 facilities that could not be geocoded. |
+| `data/appendix/truong_thcs_hanoi.csv` | 630 lower-secondary schools from OpenStreetMap (ODbL), possibly incomplete. |
 
-## CSV file guide
+Interactive map: [docs/index.html](docs/index.html), rebuilt with `python scripts/build_map_126.py`.
 
-All distances are in **kilometres**. IDs connect files: `commune_id` identifies a commune and `facility_id` identifies a facility.
-
-| File | Purpose | Main fields / use |
-|---|---|---|
-| `data/processed/case1/population.csv` | Case 1 demand: one row per commune with the estimated number of children under 5. | Use `children_under_5` as demand. The centroid columns provide origin coordinates. |
-| `data/processed/case1/facilities.csv` | Candidate health facilities and schools for Case 1; school IDs use `school_`. | Contains names, types, and coordinates. `capacity` is empty because verified capacity is unavailable. |
-| `data/processed/case1/sites_capacity.csv` | **Synthetic** integer capacities for Case 1 experiments only. | `facility_id`, `capacity` (integer), `capacity_source=synthetic`, `capacity_unit`. Same facility order as the distance matrix; the integer total preserves estimated demand (399–400 per site). Not verified vaccination throughput. |
-| `data/processed/case1/distance_matrix.csv` | Straight-line distance from every commune to every candidate site. | Rows are communes and columns are facilities. Use as the baseline cost matrix. |
-| `data/processed/case1/road_distance_matrix.csv` | OSRM road distance from every commune centroid to every candidate site. | **Currently unavailable:** the old 320-site matrix was invalidated; start local OSRM and rebuild for 1,804 sites. Never substitute straight-line values as road distances. |
-| `data/processed/case1/allocation_demo.csv` | Greedy example using synthetic equal facility capacities. | Contains commune–facility pairs, assigned children, and distance. It is not an official or optimal result. |
-| `data/processed/case2/scenario2_education_facilities.csv` | Candidate schools for Case 2. | Contains school names, types, and coordinates. `capacity` is empty because verified seat counts are unavailable. |
-
-Related non-CSV files:
-
-- `hanoi_boundaries.geojson`: commune boundaries shared by both cases.
-- `scenario2_sampled_children.geojson`: 10,000 reproducible sample locations for children aged 5–14.
-- `scenario2_population_5_14_hanoi.tif`: age 5–14 population-density raster clipped to Hanoi.
-- Metadata JSON files: sources, generation details, checksums, and limitations.
+> The old pipeline in `scripts/`, `src/` and `tests/` still targets the removed 584-commune GADM data and needs updating before use.
 
 ## Quick start
 
